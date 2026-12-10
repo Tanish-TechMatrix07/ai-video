@@ -61,7 +61,8 @@ def video(s):
     if key in {'V04','V31','V32','V34','V43'}:
         vf.append("curves=all='0/0 0.17/0.18 0.72/0.72 0.93/0.92 1/0.99'")
     ff(['-y','-threads','2','-ss',t['start_seconds'],'-i',root/s['source'],'-map','0:v:0','-an',
-        '-filter_threads','1','-vf',','.join(vf),'-r','25','-frames:v',s['duration_frames'],
+        '-filter_threads','1','-vf',','.join(vf),'-r','25','-frames:v',
+        s.get('picture_tail',{}).get('from_frame',s['duration_frames']),
         '-c:v','libx264','-preset','veryfast','-crf','16','-threads','2','-g','25','-pix_fmt','yuv420p',
         '-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-movflags','+faststart',file])
     print('picture',name,flush=True)
@@ -117,8 +118,12 @@ def extract(c):
     return c
 
 if __name__=='__main__':
+    picture_jobs=plan['scenes']+[
+        {**s['picture_tail'],'media_type':'photo'}
+        for s in plan['scenes'] if s.get('picture_tail')
+    ]
     with ThreadPoolExecutor(max_workers=3) as pool:
-        for _ in pool.map(lambda sc: photo(sc) if sc['media_type']=='photo' else video(sc),plan['scenes']):
+        for _ in pool.map(lambda sc: photo(sc) if sc['media_type']=='photo' else video(sc),picture_jobs):
             pass
     with ThreadPoolExecutor(max_workers=4) as pool:
         cues=list(pool.map(extract,cue_jobs()))

@@ -25,6 +25,7 @@ export const photoDirection: Record<string, Framing> = {
     mat: true,
     brightness: 1.015,
   },
+  P055: { from: [1, 0.26, 0], to: [1.02, 0.24, 0], mat: true },
   P064: { from: [1, 0.41, 0], to: [1.01, 0.38, 0], mat: true },
   P070: { from: [1.006, 0.25, 0], to: [1.034, 0.23, 3], brightness: 1.015 },
   P097: {

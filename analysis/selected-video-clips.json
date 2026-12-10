@@ -438,33 +438,33 @@
       "preview_frame": "analysis/video-contact-sheets/preview-media/S18-V24.jpg"
     },
     {
-      "clip_id": "S19-V23",
-      "video_id": "V23",
+      "clip_id": "S19-V24",
+      "video_id": "V24",
       "scene_number": 19,
-      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C288A261129_104055QE_CANON.MP4",
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C289A261129_104139X1_CANON.MP4",
       "scene_title": "The temple dance line",
       "category": "temple dance",
       "trim": {
-        "start_source_frame": 130,
-        "end_source_frame_exclusive": 295,
+        "start_source_frame": 171,
+        "end_source_frame_exclusive": 283,
         "source_fps": 25,
-        "start_seconds": 5.2,
-        "end_seconds_exclusive": 11.8,
-        "start_timecode": "00:00:05:05",
-        "end_timecode_exclusive": "00:00:11:20",
+        "start_seconds": 6.84,
+        "end_seconds_exclusive": 11.32,
+        "start_timecode": "00:00:06:21",
+        "end_timecode_exclusive": "00:00:11:08",
         "playback_rate": 1
       },
-      "duration_frames_at_25": 165,
-      "editorial_evidence": "The pink, green and red outfits converge in a raised-hand dance line with smiling faces.",
+      "duration_frames_at_25": 112,
+      "editorial_evidence": "Continue the wider temple angle, then hold on a photograph of the dance line.",
       "technical_evidence": {
-        "median_proxy_sharpness": 1918.1,
-        "rapid_visual_change_samples": 33,
-        "sample_count": 33,
-        "median_250ms_rms_dbfs": -12.8,
-        "peak_bin_dbfs": 1.9
+        "median_proxy_sharpness": 2078.1,
+        "rapid_visual_change_samples": 16,
+        "sample_count": 22,
+        "median_250ms_rms_dbfs": -12.3,
+        "peak_bin_dbfs": -0.2
       },
       "audio_treatment": "Use crowd rhythm briefly if clear. If camera audio contains competing PA music, mute the source and carry a single instrumental cue.",
-      "preview_frame": "analysis/video-contact-sheets/preview-media/S19-V23.jpg"
+      "preview_frame": "analysis/video-contact-sheets/preview-media/S19-V24.jpg"
     },
     {
       "clip_id": "S20-V25",
@@ -989,7 +989,7 @@
       "preview_frame": "analysis/video-contact-sheets/preview-media/S54-V48.jpg"
     }
   ],
-  "unique_source_videos": 32,
+  "unique_source_videos": 31,
   "reviewed_alternates": [
     {
       "video_id": "V01",
@@ -1710,6 +1710,29 @@
             "sample_count": 21,
             "median_250ms_rms_dbfs": -15.1,
             "peak_bin_dbfs": 1.4
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "V23",
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C288A261129_104055QE_CANON.MP4",
+      "candidate_ranges": [
+        {
+          "start_source_frame": 130,
+          "end_source_frame_exclusive": 295,
+          "source_fps": 25,
+          "start_seconds": 5.2,
+          "end_seconds_exclusive": 11.8,
+          "start_timecode": "00:00:05:05",
+          "end_timecode_exclusive": "00:00:11:20",
+          "playback_rate": 1,
+          "technical_evidence": {
+            "median_proxy_sharpness": 1918.1,
+            "rapid_visual_change_samples": 33,
+            "sample_count": 33,
+            "median_250ms_rms_dbfs": -12.8,
+            "peak_bin_dbfs": 1.9
           }
         }
       ]

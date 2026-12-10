@@ -1002,17 +1002,17 @@
       "chapter_id": "03",
       "chapter_title": "Blessings and family",
       "title": "The temple dance line",
-      "media_label": "V23",
+      "media_label": "V24",
       "media_type": "video",
-      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C288A261129_104055QE_CANON.MP4",
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C289A261129_104139X1_CANON.MP4",
       "trim": {
-        "start_source_frame": 130,
-        "end_source_frame_exclusive": 295,
+        "start_source_frame": 171,
+        "end_source_frame_exclusive": 283,
         "source_fps": 25,
-        "start_seconds": 5.2,
-        "end_seconds_exclusive": 11.8,
-        "start_timecode": "00:00:05:05",
-        "end_timecode_exclusive": "00:00:11:20",
+        "start_seconds": 6.84,
+        "end_seconds_exclusive": 11.32,
+        "start_timecode": "00:00:06:21",
+        "end_timecode_exclusive": "00:00:11:08",
         "playback_rate": 1
       },
       "start_frame": 2260,
@@ -1026,7 +1026,7 @@
         "frames": 0,
         "description": "Straight cut"
       },
-      "movement": "Use the lateral motion and stop before faces become blocked.",
+      "movement": "Continue the wider temple angle, then hold on a photograph of the dance line.",
       "audio_treatment": "Use crowd rhythm briefly if clear. If camera audio contains competing PA music, mute the source and carry a single instrumental cue.",
       "audio_plan": {
         "kind": "source dance texture candidate",
@@ -1040,14 +1040,20 @@
         "intensity": 2,
         "direction": "Simple melody with room for gestures"
       },
-      "preview_image": "analysis/video-contact-sheets/preview-media/S19-V23.jpg",
-      "preview_video": "analysis/video-contact-sheets/preview-media/S19-V23.mp4",
+      "preview_image": "analysis/video-contact-sheets/preview-media/S19-V24.jpg",
+      "preview_video": "analysis/video-contact-sheets/preview-media/S19-V24.mp4",
       "technical_evidence": {
-        "median_proxy_sharpness": 1918.1,
-        "rapid_visual_change_samples": 33,
-        "sample_count": 33,
-        "median_250ms_rms_dbfs": -12.8,
-        "peak_bin_dbfs": 1.9
+        "median_proxy_sharpness": 2078.1,
+        "rapid_visual_change_samples": 16,
+        "sample_count": 22,
+        "median_250ms_rms_dbfs": -12.3,
+        "peak_bin_dbfs": -0.2
+      },
+      "picture_tail": {
+        "from_frame": 112,
+        "media_label": "P055",
+        "source": "public/selected-photos/04-celebration/06-055-0Z5A2596.JPG",
+        "preview_image": "analysis/video-contact-sheets/preview-media/P055.jpg"
       }
     },
     {
@@ -2942,13 +2948,13 @@
     },
     {
       "scene_number": 19,
-      "media_label": "V23",
-      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C288A261129_104055QE_CANON.MP4",
+      "media_label": "V24",
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C289A261129_104139X1_CANON.MP4",
       "status": "audition required, disabled by default",
       "start_frame": 2260,
-      "end_frame_exclusive": 2425,
-      "source_start_seconds": 5.2,
-      "source_end_seconds_exclusive": 11.8,
+      "end_frame_exclusive": 2372,
+      "source_start_seconds": 6.84,
+      "source_end_seconds_exclusive": 11.32,
       "lead_frames": 0,
       "tail_frames": 0,
       "fade_in_frames": 4,

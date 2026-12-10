@@ -39,15 +39,21 @@ cues=json.loads((root/'src/film/audio-cues.json').read_text(encoding='utf-8'))
 assert len(cues)==31 and all((media/c['path']).is_file() for c in cues)
 assert (media/'audio/preview-score.m4a').is_file()
 def asset(s):
+    tail=s.get('picture_tail')
+    if tail:
+        assert 0<tail['from_frame']<s['duration_frames']
+        with Image.open(media/f"photo/{tail['media_label']}.jpg") as still:
+            still.verify()
     if not s['trim']:
         with Image.open(media/f"photo/{s['media_label']}.jpg") as still:
             still.verify()
         return
     f=media/f"video/S{s['scene_number']:02}-{s['media_label']}.mp4"
     x=probe(f)['streams'][0]
-    assert x['codec_name']=='h264' and int(x['nb_frames'])==s['duration_frames'],f
+    clip_frames=tail['from_frame'] if tail else s['duration_frames']
+    assert x['codec_name']=='h264' and int(x['nb_frames'])==clip_frames,f
     assert Fraction(x['avg_frame_rate'])==25 and (x['width'],x['height'])==(1920,1080),f
-    assert (Fraction(str(s['trim']['end_seconds_exclusive']))-Fraction(str(s['trim']['start_seconds'])))*25==s['duration_frames'],f
+    assert (Fraction(str(s['trim']['end_seconds_exclusive']))-Fraction(str(s['trim']['start_seconds'])))*25==clip_frames,f
 with ThreadPoolExecutor(max_workers=4) as pool:
     list(pool.map(asset,scenes))
 if '--preflight' in sys.argv:
