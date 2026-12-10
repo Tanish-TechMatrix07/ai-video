@@ -5,9 +5,12 @@ import wave
 import numpy as np
 from scipy.signal import lfilter
 import subprocess
+import sys
 
 root=Path(__file__).resolve().parents[1]
-plan=json.loads((root/'analysis/master-timeline.json').read_text(encoding='utf-8'))
+silver='--silver' in sys.argv
+timeline='silver-jubilee-timeline.json' if silver else 'master-timeline.json'
+plan=json.loads((root/'analysis'/timeline).read_text(encoding='utf-8'))
 rate=32000
 rng=np.random.default_rng(8625)
 count=round(plan['duration_seconds']*rate)
@@ -90,11 +93,12 @@ track*=fade[:,None]
 track*=.53/np.max(np.abs(track))
 dest=root/'public/film-media/audio'
 dest.mkdir(parents=True,exist_ok=True)
-tmp=dest/'preview-score.wav'
+stem='silver-jubilee-score' if silver else 'preview-score'
+tmp=dest/f'{stem}.wav'
 with wave.open(str(tmp),'wb') as handle:
     handle.setnchannels(2)
     handle.setsampwidth(2)
     handle.setframerate(rate)
     handle.writeframes(np.rint(track*32767).astype('<i2').tobytes())
-subprocess.run(['ffmpeg','-nostdin','-v','error','-y','-i',str(tmp),'-c:a','aac','-b:a','192k','-ar','48000',str(dest/'preview-score.m4a')],check=True)
+subprocess.run(['ffmpeg','-nostdin','-v','error','-y','-i',str(tmp),'-c:a','aac','-b:a','192k','-ar','48000',str(dest/f'{stem}.m4a')],check=True)
 tmp.unlink()

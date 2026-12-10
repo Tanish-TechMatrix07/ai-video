@@ -45,8 +45,8 @@ export const photoDirection: Record<string, Framing> = {
   },
   P121: { from: [1.04, 0.54, -12], to: [1.014, 0.47, 2], brightness: 1.025 },
   P123: {
-    from: [1.015, 0.39, -8],
-    to: [1.035, 0.49, 10],
+    from: [1.008, 0.01, -4],
+    to: [1.022, 0.04, 7],
     brightness: 1.027,
     saturation: 0.95,
   },

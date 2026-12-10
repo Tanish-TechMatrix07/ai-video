@@ -6,12 +6,14 @@ import {
   useCurrentFrame,
 } from "remotion";
 import { photoDirection } from "./photo-direction";
+import { ColorGrade } from "./ColorGrade";
 import { filmAsset, photoPath } from "./timeline";
 
-const easing = Easing.bezier(0.25, 0.04, 0.38, 1);
-const warmMat = "#17120f";
+const ease = Easing.bezier(0.25, 0.04, 0.38, 1);
+const paper = "#f5f0e6";
+const silver = "#b1b6b8";
 
-export const Photograph = ({
+const PhotoLayout = ({
   label,
   duration,
 }: {
@@ -20,36 +22,45 @@ export const Photograph = ({
 }) => {
   const frame = useCurrentFrame();
   const d = photoDirection[label];
-  const p = interpolate(frame, [0, duration - 1], [0, 1], {
+  const progress = interpolate(frame, [0, duration - 1], [0, 1], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
-    easing,
+    easing: ease,
   });
   const [scale, focus, drift] = d.from.map(
-    (value, index) => value + (d.to[index] - value) * p,
+    (v, i) => v + (d.to[i] - v) * progress,
   );
   const path = filmAsset(photoPath(label));
-  const correction = `brightness(${d.brightness ?? 1}) saturate(${d.saturation ?? 1})`;
+  const direction = d.brightness ?? 1;
+  const correction =
+    "brightness(" + direction + ") saturate(" + (d.saturation ?? 1) + ")";
   if (d.collageWith) {
+    const leftLead = label === "P132";
+    const slide = interpolate(frame, [0, 22], [25, 0], {
+      extrapolateLeft: "clamp",
+      extrapolateRight: "clamp",
+      easing: ease,
+    });
+    const primary = {
+      left: leftLead ? 100 : 756,
+      top: leftLead ? 136 : 122,
+      width: 1054,
+      height: 703,
+    };
+    const secondary = {
+      left: leftLead ? 1208 : 100,
+      top: leftLead ? 410 : 352,
+      width: 612,
+      height: 408,
+    };
     return (
-      <AbsoluteFill
-        style={{
-          background:
-            "radial-gradient(ellipse at 64% 37%, #483329, #1b1512 76%)",
-        }}
-      >
+      <AbsoluteFill style={{ background: paper, overflow: "hidden" }}>
         <div
           style={{
             position: "absolute",
-            left: 122,
-            top: 207,
-            width: 630,
-            height: 470,
-            padding: 9,
-            background: "#c6a781",
-            boxShadow: "0 35px 65px #0a0608a0",
-            translate: `${5 - 9 * p}px ${9 - 9 * p}px`,
-            rotate: "-2.5deg",
+            ...secondary,
+            translate: -(slide * 0.58) + "px 0",
+            overflow: "hidden",
           }}
         >
           <Img
@@ -58,7 +69,6 @@ export const Photograph = ({
               width: "100%",
               height: "100%",
               objectFit: "contain",
-              background: "#181310",
               display: "block",
             }}
           />
@@ -66,49 +76,45 @@ export const Photograph = ({
         <div
           style={{
             position: "absolute",
-            left: 679,
-            top: 155,
-            width: 1122,
-            height: 759,
-            padding: 9,
-            background: "#eee0cc",
-            boxShadow: "0 40px 95px #0a0608aa",
-            translate: `${8 - 8 * p}px ${12 - 12 * p}px`,
-            rotate: "1.2deg",
+            ...primary,
+            translate: slide + "px 0",
+            overflow: "hidden",
           }}
         >
-          <div
+          <Img
+            src={path}
             style={{
               width: "100%",
               height: "100%",
-              overflow: "hidden",
-              background: warmMat,
+              objectFit: "contain",
+              display: "block",
+              scale,
+              transformOrigin: "50% " + focus * 100 + "%",
+              filter: correction,
             }}
-          >
-            <Img
-              src={path}
-              style={{
-                width: "100%",
-                height: "100%",
-                display: "block",
-                objectFit: "contain",
-                scale,
-                filter: correction,
-              }}
-            />
-          </div>
+          />
         </div>
+        <div
+          style={{
+            position: "absolute",
+            left: leftLead ? 1168 : 733,
+            top: 244,
+            width: 1,
+            height: 565,
+            background: silver,
+            opacity: 0.75,
+          }}
+        />
       </AbsoluteFill>
     );
   }
-  const card = d.mat;
+  const inset = d.mat;
+  const wideInset = label === "P120" || label === "P128";
   return (
     <AbsoluteFill
       style={{
+        background: inset ? paper : "#1c2022",
         overflow: "hidden",
-        background: card
-          ? "radial-gradient(ellipse at 50% 32%, #49372b, #201915 75%)"
-          : warmMat,
         justifyContent: "center",
         alignItems: "center",
       }}
@@ -116,12 +122,9 @@ export const Photograph = ({
       <div
         style={{
           position: "relative",
-          width: card ? 1455 : 1920,
-          height: card ? 972 : 1080,
+          width: inset ? (wideInset ? 1512 : 1560) : 1920,
+          height: inset ? (wideInset ? 1008 : 1040) : 1080,
           overflow: "hidden",
-          background: card ? "#231b16" : warmMat,
-          outline: card ? "1px solid #c9ad815f" : undefined,
-          boxShadow: card ? "0 18px 66px #06040494" : undefined,
         }}
       >
         <Img
@@ -130,10 +133,10 @@ export const Photograph = ({
             width: "100%",
             height: "100%",
             display: "block",
-            objectFit: card ? "contain" : "cover",
-            objectPosition: `50% ${focus * 100}%`,
-            transformOrigin: `50% ${focus * 100}%`,
-            translate: `${drift}px 0`,
+            objectFit: inset ? "contain" : "cover",
+            objectPosition: "50% " + focus * 100 + "%",
+            transformOrigin: "50% " + focus * 100 + "%",
+            translate: drift + "px 0",
             scale,
             filter: correction,
           }}
@@ -142,3 +145,15 @@ export const Photograph = ({
     </AbsoluteFill>
   );
 };
+
+export const Photograph = ({
+  label,
+  duration,
+}: {
+  label: string;
+  duration: number;
+}) => (
+  <ColorGrade look={label}>
+    <PhotoLayout label={label} duration={duration} />
+  </ColorGrade>
+);

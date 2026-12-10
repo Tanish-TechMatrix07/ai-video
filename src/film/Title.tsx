@@ -6,73 +6,91 @@ import {
   useCurrentFrame,
 } from "remotion";
 
-const ivory = "#fff1dc";
-const gold = "#e8c492";
-const serif = "Georgia, 'Times New Roman', serif";
-const smooth = {
+const ivory = "#fff5e4";
+const silver = "#d3dce1";
+const serif = "'Baskerville Old Face', Georgia, serif";
+const sans = "'Segoe UI', sans-serif";
+const ease = {
   extrapolateLeft: "clamp",
   extrapolateRight: "clamp",
-  easing: Easing.bezier(0.24, 0.1, 0.32, 1),
+  easing: Easing.bezier(0.22, 0.69, 0.24, 1),
 } as const;
 
 export const SceneCaption = ({
   duration,
   title,
   leadIn,
+  placement = "bottom-left",
 }: {
   duration: number;
   title: string;
   leadIn?: string;
+  placement?: "top-left" | "bottom-left";
 }) => {
   const frame = useCurrentFrame();
+  const atTop = placement === "top-left";
   const opacity = interpolate(
     frame,
-    [12, 32, duration - 25, duration - 6],
+    [duration * 0.08, duration * 0.28, duration * 0.76, duration * 0.97],
     [0, 1, 1, 0],
-    smooth,
+    ease,
   );
-
+  const lift = interpolate(
+    frame,
+    [duration * 0.08, duration * 0.28],
+    [13, 0],
+    ease,
+  );
   return (
     <AbsoluteFill style={{ opacity, pointerEvents: "none" }}>
       <AbsoluteFill
         style={{
-          background:
-            "radial-gradient(ellipse at 15% 100%, #160f0bd9 0%, #160f0b83 25%, transparent 57%)",
+          background: atTop
+            ? "radial-gradient(ellipse at 10% 0%, #14191be6 0%, #14191b8a 19%, transparent 54%)"
+            : "radial-gradient(ellipse at 10% 100%, #111618e8 0%, #11161885 24%, transparent 58%)",
         }}
       />
       <Interactive.Div
         name={title}
         style={{
           position: "absolute",
-          left: 110,
-          bottom: 106,
-          translate: `0 ${interpolate(frame, [12, 32], [12, 0], smooth)}px`,
+          left: 124,
+          top: atTop ? 82 : undefined,
+          bottom: atTop ? undefined : 100,
           color: ivory,
-          textShadow: "0 3px 14px #160f0b",
-          fontFamily: serif,
-          fontSize: 60,
-          lineHeight: 1.15,
+          translate: "0 " + lift + "px",
+          textShadow: "0 2px 12px #101315",
+          display: "flex",
+          alignItems: "center",
+          gap: 23,
         }}
       >
         <div
-          style={{ width: 64, height: 2, background: gold, marginBottom: 15 }}
+          style={{
+            width: 2,
+            height: leadIn ? 79 : 53,
+            background: silver,
+            opacity: 0.96,
+          }}
         />
-        {leadIn ? (
-          <div
-            style={{
-              color: gold,
-              fontFamily: "'Segoe UI', sans-serif",
-              fontSize: 23,
-              fontWeight: 600,
-              letterSpacing: 3,
-              marginBottom: 7,
-              textTransform: "uppercase",
-            }}
-          >
-            {leadIn}
-          </div>
-        ) : null}
-        {title}
+        <div style={{ lineHeight: 1.1 }}>
+          {leadIn && (
+            <div
+              style={{
+                fontFamily: sans,
+                fontSize: 21,
+                fontWeight: 600,
+                color: silver,
+                textTransform: "uppercase",
+                letterSpacing: 3.6,
+                marginBottom: 6,
+              }}
+            >
+              {leadIn}
+            </div>
+          )}
+          <div style={{ fontFamily: serif, fontSize: 64 }}>{title}</div>
+        </div>
       </Interactive.Div>
     </AbsoluteFill>
   );
@@ -81,22 +99,14 @@ export const SceneCaption = ({
 export const FilmTitle = ({ closing = false }: { closing?: boolean }) => {
   const f = useCurrentFrame();
   if (closing) {
-    const first = interpolate(f, [12, 40, 72, 96], [0, 1, 1, 0], smooth);
-    const last = interpolate(f, [93, 119, 151, 169], [0, 1, 1, 0], smooth);
+    const reflection = interpolate(f, [13, 38, 73, 99], [0, 1, 1, 0], ease);
+    const dedication = interpolate(f, [94, 119, 151, 169], [0, 1, 1, 0], ease);
     return (
-      <AbsoluteFill
-        style={{
-          justifyContent: "flex-end",
-          alignItems: "center",
-          paddingBottom: 119,
-          color: ivory,
-          textAlign: "center",
-        }}
-      >
+      <AbsoluteFill style={{ color: ivory, textAlign: "center" }}>
         <AbsoluteFill
           style={{
             background:
-              "linear-gradient(0deg, #130e0ce3, #1b130e58 27%, transparent 49%)",
+              "linear-gradient(0deg,#101416ee,#1014167f 23%,transparent 46%)",
           }}
         />
         <Interactive.Div
@@ -104,11 +114,14 @@ export const FilmTitle = ({ closing = false }: { closing?: boolean }) => {
           style={{
             position: "absolute",
             bottom: 124,
-            opacity: first,
+            left: 180,
+            right: 180,
+            opacity: reflection,
+            translate: "0 " + interpolate(f, [13, 38], [12, 0], ease) + "px",
             fontFamily: serif,
-            fontSize: 64,
-            lineHeight: 1.13,
-            textShadow: "0 4px 24px #000",
+            fontSize: 69,
+            lineHeight: 1.06,
+            textShadow: "0 3px 18px #0d1113",
           }}
         >
           Some moments pass.
@@ -116,98 +129,98 @@ export const FilmTitle = ({ closing = false }: { closing?: boolean }) => {
           Some memories stay forever.
         </Interactive.Div>
         <Interactive.Div
-          name="Closing dedication"
+          name="Silver jubilee dedication"
           style={{
             position: "absolute",
-            bottom: 148,
-            opacity: last,
-            color: ivory,
+            bottom: 119,
+            left: 140,
+            right: 140,
+            opacity: dedication,
             fontFamily: serif,
-            fontSize: 59,
-            textShadow: "0 4px 24px #000",
+            fontSize: 68,
+            lineHeight: 1.08,
+            textShadow: "0 3px 18px #0d1113",
           }}
         >
-          Celebrating Love, Family &amp; Togetherness
           <div
             style={{
+              width: 87,
               height: 2,
-              width: 104,
-              background: gold,
-              margin: "22px auto 0",
-              opacity: 0.85,
+              margin: "0 auto 19px",
+              background: silver,
             }}
           />
+          25 Years of Love, Blessings &amp; Togetherness
         </Interactive.Div>
       </AbsoluteFill>
     );
   }
+
+  const rise = interpolate(f, [8, 37], [66, 0], ease);
+  const reveal = interpolate(f, [8, 37], [100, 0], ease);
+  const opening = interpolate(f, [0, 14, 124, 143], [0, 1, 1, 0], ease);
+  const details = interpolate(f, [27, 53, 124, 143], [0, 1, 1, 0], ease);
+  const rule = interpolate(f, [16, 48], [0, 122], ease);
   return (
-    <AbsoluteFill
-      style={{ alignItems: "center", color: ivory, textAlign: "center" }}
-    >
+    <AbsoluteFill style={{ color: ivory, textAlign: "center" }}>
       <AbsoluteFill
         style={{
           background:
-            "linear-gradient(180deg,#160f0bc5 0%,#160f0b7a 16%,transparent 47%)",
+            "linear-gradient(180deg,#101619de 0%,#101619a2 23%,transparent 51%)",
         }}
       />
       <Interactive.Div
-        name="25-year anniversary milestone"
+        name="25 Years Together"
         style={{
           position: "absolute",
-          top: 78,
-          opacity: interpolate(f, [8, 36, 135, 157], [0, 1, 1, 0], smooth),
-          color: gold,
-          fontFamily: "'Segoe UI', sans-serif",
-          fontSize: 29,
-          fontWeight: 600,
-          letterSpacing: 6,
-          textTransform: "uppercase",
-          textShadow: "0 3px 14px #170e0c",
+          top: 97,
+          left: 110,
+          right: 110,
+          opacity: opening,
+          fontFamily: serif,
+          fontSize: 140,
+          lineHeight: 1.05,
+          letterSpacing: 2.2,
+          clipPath: "inset(0 0 " + reveal + "% 0)",
+          textShadow: "0 5px 24px #101619",
         }}
       >
-        Celebrating 25 Years of Marriage
+        <div style={{ translate: "0 " + rise + "px" }}>25 YEARS TOGETHER</div>
       </Interactive.Div>
       <Interactive.Div
-        name="Opening title"
+        name="Silver jubilee and couple names"
         style={{
           position: "absolute",
-          top: 132,
-          width: 1680,
-          opacity: interpolate(f, [12, 39, 135, 157], [0, 1, 1, 0], smooth),
-          translate: `0 ${interpolate(f, [12, 39], [13, 0], smooth)}px`,
-          fontFamily: serif,
-          fontWeight: 400,
-          fontSize: 96,
-          lineHeight: 1.06,
-          textShadow: "0 5px 28px #170e0c",
-        }}
-      >
-        A Celebration of Togetherness
-      </Interactive.Div>
-      <Interactive.Div
-        name="Opening subtitle"
-        style={{
-          position: "absolute",
-          top: 264,
-          width: 1500,
-          opacity: interpolate(f, [30, 55, 134, 156], [0, 1, 1, 0], smooth),
-          color: gold,
-          fontFamily: serif,
-          fontSize: 40,
-          fontStyle: "italic",
-          textShadow: "0 4px 12px #170e0c",
+          top: 255,
+          left: 130,
+          right: 130,
+          opacity: details,
+          textShadow: "0 3px 12px #101619",
         }}
       >
         <div
           style={{
             height: 2,
-            width: 120,
-            background: gold,
-            margin: "0 auto 19px",
+            width: rule,
+            background: silver,
+            margin: "0 auto 14px",
           }}
         />
-        A journey of love, blessings and beautiful memories.
+        <div
+          style={{
+            fontFamily: sans,
+            fontSize: 26,
+            letterSpacing: 5,
+            color: silver,
+            fontWeight: 500,
+            textTransform: "uppercase",
+          }}
+        >
+          A Silver Jubilee Celebration
+        </div>
+        <div style={{ fontFamily: serif, fontSize: 55, marginTop: 8 }}>
+          Nehal &amp; Vimal Kagathara
+        </div>
       </Interactive.Div>
     </AbsoluteFill>
   );

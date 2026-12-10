@@ -57,5 +57,6 @@ Run `npm.cmd run lint` to check ESLint and TypeScript. The setup above uses the 
 python -m pip install Pillow numpy scipy
 python scripts/prepare-film.py --replace
 python scripts/preview-score.py
+python scripts/scene-music.py
 python scripts/audio-review.py
 ```

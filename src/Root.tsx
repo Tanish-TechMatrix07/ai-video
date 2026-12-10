@@ -7,10 +7,11 @@ export const RemotionRoot = () => (
     id="AnniversaryFilm"
     component={AnniversaryFilm}
     defaultProps={{
-      scoreFile: "audio/preview-score.m4a",
+      scoreFile: "audio/silver-jubilee-score.m4a",
       scoreGain: 0.86,
       approvedCues: [],
       usePreviewAmbience: true,
+      useSceneMusic: true,
     }}
     fps={film.fps}
     width={film.width}

@@ -1,0 +1,35 @@
+{
+  "runtime_seconds": 257.16,
+  "frames": 6429,
+  "fps": 25,
+  "resolution": [
+    960,
+    540
+  ],
+  "codec": "h264",
+  "audio_codec": "aac",
+  "audio_channels": 2,
+  "sample_rate": 48000,
+  "integrated_lufs": -15.2,
+  "true_peak_dbtp": -1.5,
+  "expected_black_fade_frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6421,
+    6422,
+    6423,
+    6424,
+    6425,
+    6426,
+    6427,
+    6428
+  ],
+  "unexpected_black_frames": [],
+  "original_photo_checksums_matched": 179,
+  "original_video_checksums_matched": 48,
+  "before_and_after_samples": 30,
+  "comparison_pairs": 17
+}

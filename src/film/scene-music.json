@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Temple devotion",
+    "path": "audio/temple-devotion.m4a",
+    "firstScene": 17,
+    "lastScene": 19,
+    "gain": 0.79
+  },
+  {
+    "name": "Hall reflection",
+    "path": "audio/hall-reflection.m4a",
+    "firstScene": 31,
+    "lastScene": 31,
+    "gain": 0.71
+  },
+  {
+    "name": "Celebration dance",
+    "path": "audio/celebration-dance.m4a",
+    "firstScene": 32,
+    "lastScene": 37,
+    "gain": 0.87
+  }
+]

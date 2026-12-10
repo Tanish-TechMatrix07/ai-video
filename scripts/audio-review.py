@@ -5,11 +5,18 @@ import json
 root=Path(__file__).resolve().parents[1]
 out=root/'analysis'
 cues=json.loads((root/'src/film/audio-cues.json').read_text(encoding='utf-8'))
-plan=json.loads((out/'master-timeline.json').read_text(encoding='utf-8'))
+silver=(out/'silver-jubilee-timeline.json').is_file()
+plan=json.loads((out/('silver-jubilee-timeline.json' if silver else 'master-timeline.json')).read_text(encoding='utf-8'))
 for cue in cues:
     s=plan['scenes'][cue['scene']-1]
     cue['picture']=s['preview_image']
     cue['timecode']=s['start_timecode']
+    head=s.get('picture_trim_before',0)
+    relative=cue['timelineFrame']-s.get('reference_start_frame',s['start_frame'])
+    trimmed=s['duration_frames']<s.get('reference_duration_frames',s['duration_frames'])
+    kept=min(cue['frames']-head,s['duration_frames']-relative) if trimmed else cue['frames']
+    cue['listenFrom']=head/plan['fps']
+    cue['listenTo']=(head+kept)/plan['fps']
     cue['kind']=cue['kind'].removeprefix('source ').removesuffix(' candidate')
 page=r'''<!doctype html>
 <html lang="en">
@@ -90,8 +97,8 @@ function open(c) {
   current=c
   ui('shot').src=path(c.picture);ui('shot').alt=c.title
   ui('title').textContent=label(c.number)+' · '+c.title
-  ui('timing').textContent=c.mediaLabel+' · source '+c.startSeconds.toFixed(2)+'–'+c.endSeconds.toFixed(2)+' s · picture '+c.timecode
-  ui('listen').src=path('public/film-media/'+c.path)
+  ui('timing').textContent=c.mediaLabel+' · source '+(c.startSeconds+c.listenFrom).toFixed(2)+'–'+(c.startSeconds+c.listenTo).toFixed(2)+' s · picture '+c.timecode
+  ui('listen').src=path('public/film-media/'+c.path)+'#t='+c.listenFrom+','+c.listenTo
   ui('note').textContent=c.note
   ui('level').textContent='Source excerpt after high-pass · '+c.sampleRmsDb+' dBFS RMS · peak '+c.samplePeakDb+' dBFS · review trim '+c.reviewAttenuationDb+' dB'
   ui('original').href=path(c.source)
@@ -109,10 +116,11 @@ ui('kind').onchange=render
 ui('state').onchange=render
 ui('export').onclick=()=>{
   const approvedCues=cues.filter(c=>decisions[c.number]==='approved').map(c=>c.number)
-  const file=new Blob([JSON.stringify({approvedCues,usePreviewAmbience:false,scoreFile:'audio/preview-score.m4a',scoreGain:.86},null,2)],{type:'application/json'})
+  const file=new Blob([JSON.stringify({approvedCues,usePreviewAmbience:false,useSceneMusic:true,scoreFile:'__SCORE__',scoreGain:.86},null,2)],{type:'application/json'})
   const a=document.createElement('a');a.href=URL.createObjectURL(file);a.download='anniversary-sound-props.json';a.click()
   setTimeout(()=>URL.revokeObjectURL(a.href),1000)
 }
 open(current)
 </script></body></html>'''
-(out/'audio-review.html').write_text(page.replace('__CUES__',json.dumps(cues,ensure_ascii=False).replace('<','\\u003c')),encoding='utf-8')
+score='audio/silver-jubilee-score.m4a' if silver else 'audio/preview-score.m4a'
+(out/'audio-review.html').write_text(page.replace('__SCORE__',score).replace('__CUES__',json.dumps(cues,ensure_ascii=False).replace('<','\\u003c')),encoding='utf-8')

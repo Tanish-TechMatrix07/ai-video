@@ -13,6 +13,8 @@ The Remotion composition is `AnniversaryFilm`, 1920 × 1080 at 25 fps, with 6,70
 
 ## Audio
 
+The revised cut uses the event's camera audio during the temple bhakti singing, then an original devotional-style arrangement under the wider temple gathering and dance. The hall microphone scene has a separate felt-key and string cue, followed by an original percussion-led track across the hall dance sequence. Enable or disable these additions with the `useSceneMusic` composition prop. The rest of the film uses the existing instrumental bed and ambience settings.
+
 No standalone project music was found. The preview uses a locally synthesized original cue with a gentle plucked motif, warm pads and a soft percussion lift. It accents the dance and cake edits directly. For the full mix, use an original or cleared instrumental with separate melody and percussion stems if available. Plan a sparse opening and temple bed, a celebratory pulse near 100 BPM for the hall dance, and a quieter reprise for the farewell and closing.
 
 The numbered audition page links 31 excerpts and their original sources. It tracks approval or skip decisions and exports Remotion sound settings. All original audio candidates were measured locally and selected passages had local recognition probes. A listener still needs to confirm wording and intelligibility. The preview keeps all candidate dialogue muted and uses low provisional ambience under selected moments. The separate source-audio lane supports pre-laps, tails, per-clip fades and music ducking when verified dialogue is enabled.
