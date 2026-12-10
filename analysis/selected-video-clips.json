@@ -1,0 +1,1718 @@
+{
+  "source_origin": "Source frame zero is the beginning of each file",
+  "endpoint": "Exclusive, with native rate recorded per clip",
+  "selected_segments": [
+    {
+      "clip_id": "S01-V27",
+      "video_id": "V27",
+      "scene_number": 1,
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C304H261129_105959WP_CANON.MP4",
+      "scene_title": "The carved dome",
+      "category": "temple detail",
+      "trim": {
+        "start_source_frame": 80,
+        "end_source_frame_exclusive": 480,
+        "source_fps": 100,
+        "start_seconds": 0.8,
+        "end_seconds_exclusive": 4.8,
+        "start_timecode": "00:00:00:80",
+        "end_timecode_exclusive": "00:00:04:80",
+        "playback_rate": 1
+      },
+      "duration_frames_at_25": 100,
+      "editorial_evidence": "Concentric carved ceiling is centered and stable, echoing the dome in still 068.",
+      "technical_evidence": {
+        "median_proxy_sharpness": 1168.8,
+        "rapid_visual_change_samples": 3,
+        "sample_count": 20,
+        "median_250ms_rms_dbfs": -26.7,
+        "peak_bin_dbfs": -10.2
+      },
+      "audio_treatment": "Mute the source track.",
+      "preview_frame": "analysis/video-contact-sheets/preview-media/S01-V27.jpg"
+    },
+    {
+      "clip_id": "S03-V03",
+      "video_id": "V03",
+      "scene_number": 3,
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C215A261129_093554E8_CANON.MP4",
+      "scene_title": "The yellow bus arrives",
+      "category": "arrival",
+      "trim": {
+        "start_source_frame": 379,
+        "end_source_frame_exclusive": 529,
+        "source_fps": 25,
+        "start_seconds": 15.16,
+        "end_seconds_exclusive": 21.16,
+        "start_timecode": "00:00:15:04",
+        "end_timecode_exclusive": "00:00:21:04",
+        "playback_rate": 1
+      },
+      "duration_frames_at_25": 150,
+      "editorial_evidence": "Yellow bus approaches through the trees and fills the composition.",
+      "technical_evidence": {
+        "median_proxy_sharpness": 1696.2,
+        "rapid_visual_change_samples": 12,
+        "sample_count": 30,
+        "median_250ms_rms_dbfs": -21.9,
+        "peak_bin_dbfs": -2.7
+      },
+      "audio_treatment": "Use low source ambience if it is free of distracting overlap.",
+      "preview_frame": "analysis/video-contact-sheets/preview-media/S03-V03.jpg"
+    },
+    {
+      "clip_id": "S04-V04",
+      "video_id": "V04",
+      "scene_number": 4,
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C222A261129_094318LJ_CANON.MP4",
+      "scene_title": "A welcome at the gate",
+      "category": "arrival",
+      "trim": {
+        "start_source_frame": 120,
+        "end_source_frame_exclusive": 240,
+        "source_fps": 25,
+        "start_seconds": 4.8,
+        "end_seconds_exclusive": 9.6,
+        "start_timecode": "00:00:04:20",
+        "end_timecode_exclusive": "00:00:09:15",
+        "playback_rate": 1
+      },
+      "duration_frames_at_25": 120,
+      "editorial_evidence": "Woman in orange and young woman in ivory meet in the welcome group; hands rise and expressions settle.",
+      "technical_evidence": {
+        "median_proxy_sharpness": 2150.9,
+        "rapid_visual_change_samples": 7,
+        "sample_count": 24,
+        "median_250ms_rms_dbfs": -29.8,
+        "peak_bin_dbfs": -8.8
+      },
+      "audio_treatment": "Use low source ambience if it is free of distracting overlap.",
+      "preview_frame": "analysis/video-contact-sheets/preview-media/S04-V04.jpg"
+    },
+    {
+      "clip_id": "S05-V05",
+      "video_id": "V05",
+      "scene_number": 5,
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C224A261129_09450906_CANON.MP4",
+      "scene_title": "Steps to the temple",
+      "category": "arrival",
+      "trim": {
+        "start_source_frame": 53,
+        "end_source_frame_exclusive": 143,
+        "source_fps": 25,
+        "start_seconds": 2.12,
+        "end_seconds_exclusive": 5.72,
+        "start_timecode": "00:00:02:03",
+        "end_timecode_exclusive": "00:00:05:18",
+        "playback_rate": 1
+      },
+      "duration_frames_at_25": 90,
+      "editorial_evidence": "An elder climbs the temple steps toward camera, using the rail.",
+      "technical_evidence": {
+        "median_proxy_sharpness": 1558.6,
+        "rapid_visual_change_samples": 0,
+        "sample_count": 18,
+        "median_250ms_rms_dbfs": -31.0,
+        "peak_bin_dbfs": -17.7
+      },
+      "audio_treatment": "Use low source ambience if it is free of distracting overlap.",
+      "preview_frame": "analysis/video-contact-sheets/preview-media/S05-V05.jpg"
+    },
+    {
+      "clip_id": "S06-V08",
+      "video_id": "V08",
+      "scene_number": 6,
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C237A261129_095934C0_CANON.MP4",
+      "scene_title": "Through the carved passage",
+      "category": "temple",
+      "trim": {
+        "start_source_frame": 10,
+        "end_source_frame_exclusive": 115,
+        "source_fps": 25,
+        "start_seconds": 0.4,
+        "end_seconds_exclusive": 4.6,
+        "start_timecode": "00:00:00:10",
+        "end_timecode_exclusive": "00:00:04:15",
+        "playback_rate": 1
+      },
+      "duration_frames_at_25": 105,
+      "editorial_evidence": "Walk toward the illuminated shrine behind the visitors through the stone corridor.",
+      "technical_evidence": {
+        "median_proxy_sharpness": 810.8,
+        "rapid_visual_change_samples": 0,
+        "sample_count": 21,
+        "median_250ms_rms_dbfs": -25.9,
+        "peak_bin_dbfs": -10.4
+      },
+      "audio_treatment": "Use low source ambience if it is free of distracting overlap.",
+      "preview_frame": "analysis/video-contact-sheets/preview-media/S06-V08.jpg"
+    },
+    {
+      "clip_id": "S07-V09",
+      "video_id": "V09",
+      "scene_number": 7,
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C240A261129_100224Y1_CANON.MP4",
+      "scene_title": "The shrine",
+      "category": "temple",
+      "trim": {
+        "start_source_frame": 9,
+        "end_source_frame_exclusive": 80,
+        "source_fps": 25,
+        "start_seconds": 0.36,
+        "end_seconds_exclusive": 3.2,
+        "start_timecode": "00:00:00:09",
+        "end_timecode_exclusive": "00:00:03:05",
+        "playback_rate": 1
+      },
+      "duration_frames_at_25": 71,
+      "editorial_evidence": "Centered statue detail with a restrained tilt, usable as a brief devotional insert.",
+      "technical_evidence": {
+        "median_proxy_sharpness": 1127.3,
+        "rapid_visual_change_samples": 0,
+        "sample_count": 14,
+        "median_250ms_rms_dbfs": -24.7,
+        "peak_bin_dbfs": -4.9
+      },
+      "audio_treatment": "Mute the source track.",
+      "preview_frame": "analysis/video-contact-sheets/preview-media/S07-V09.jpg"
+    },
+    {
+      "clip_id": "S08-V10",
+      "video_id": "V10",
+      "scene_number": 8,
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C243A261129_10032642_CANON.MP4",
+      "scene_title": "An address beside the couple",
+      "category": "temple address",
+      "trim": {
+        "start_source_frame": 300,
+        "end_source_frame_exclusive": 515,
+        "source_fps": 25,
+        "start_seconds": 12.0,
+        "end_seconds_exclusive": 20.6,
+        "start_timecode": "00:00:12:00",
+        "end_timecode_exclusive": "00:00:20:15",
+        "playback_rate": 1
+      },
+      "duration_frames_at_25": 215,
+      "editorial_evidence": "Man addresses the room beside the couple; alternate is a congregation cutaway from the same take.",
+      "technical_evidence": {
+        "median_proxy_sharpness": 862.5,
+        "rapid_visual_change_samples": 1,
+        "sample_count": 43,
+        "median_250ms_rms_dbfs": -15.4,
+        "peak_bin_dbfs": 0.1
+      },
+      "audio_treatment": "Audition in context. Keep one complete phrase after a local-language check. Duck music by 12–16 dB. Use the music bed if wording or PA spill is unclear.",
+      "preview_frame": "analysis/video-contact-sheets/preview-media/S08-V10.jpg"
+    },
+    {
+      "clip_id": "S09-V11",
+      "video_id": "V11",
+      "scene_number": 9,
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C246A261129_100637DS_CANON.MP4",
+      "scene_title": "An elder’s first blessing",
+      "category": "blessing",
+      "trim": {
+        "start_source_frame": 170,
+        "end_source_frame_exclusive": 330,
+        "source_fps": 25,
+        "start_seconds": 6.8,
+        "end_seconds_exclusive": 13.2,
+        "start_timecode": "00:00:06:20",
+        "end_timecode_exclusive": "00:00:13:05",
+        "playback_rate": 1
+      },
+      "duration_frames_at_25": 160,
+      "editorial_evidence": "Seated elder smiles and raises her hands toward the kneeling couple; later angle catches the woman's smile.",
+      "technical_evidence": {
+        "median_proxy_sharpness": 1144.7,
+        "rapid_visual_change_samples": 0,
+        "sample_count": 32,
+        "median_250ms_rms_dbfs": -27.1,
+        "peak_bin_dbfs": -3.6
+      },
+      "audio_treatment": "Use low source ambience if it is free of distracting overlap.",
+      "preview_frame": "analysis/video-contact-sheets/preview-media/S09-V11.jpg"
+    },
+    {
+      "clip_id": "S10-V13",
+      "video_id": "V13",
+      "scene_number": 10,
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C253A261129_10113160_CANON.MP4",
+      "scene_title": "Hands at the ritual table",
+      "category": "temple",
+      "trim": {
+        "start_source_frame": 45,
+        "end_source_frame_exclusive": 160,
+        "source_fps": 25,
+        "start_seconds": 1.8,
+        "end_seconds_exclusive": 6.4,
+        "start_timecode": "00:00:01:20",
+        "end_timecode_exclusive": "00:00:06:10",
+        "playback_rate": 1
+      },
+      "duration_frames_at_25": 115,
+      "editorial_evidence": "Two women handle the vessels and adjust their head coverings before the congregation.",
+      "technical_evidence": {
+        "median_proxy_sharpness": 2285.2,
+        "rapid_visual_change_samples": 0,
+        "sample_count": 23,
+        "median_250ms_rms_dbfs": -12.9,
+        "peak_bin_dbfs": -0.6
+      },
+      "audio_treatment": "Use low source ambience if it is free of distracting overlap.",
+      "preview_frame": "analysis/video-contact-sheets/preview-media/S10-V13.jpg"
+    },
+    {
+      "clip_id": "S11-V14",
+      "video_id": "V14",
+      "scene_number": 11,
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C255A261129_101235GX_CANON.MP4",
+      "scene_title": "At the garlanded shrine",
+      "category": "temple",
+      "trim": {
+        "start_source_frame": 340,
+        "end_source_frame_exclusive": 500,
+        "source_fps": 25,
+        "start_seconds": 13.6,
+        "end_seconds_exclusive": 20.0,
+        "start_timecode": "00:00:13:15",
+        "end_timecode_exclusive": "00:00:20:00",
+        "playback_rate": 1
+      },
+      "duration_frames_at_25": 160,
+      "editorial_evidence": "Worshipper reaches toward the illuminated garlanded statue, surrounded by warm stone.",
+      "technical_evidence": {
+        "median_proxy_sharpness": 1155.5,
+        "rapid_visual_change_samples": 3,
+        "sample_count": 32,
+        "median_250ms_rms_dbfs": -23.8,
+        "peak_bin_dbfs": -9.7
+      },
+      "audio_treatment": "Use low source ambience if it is free of distracting overlap.",
+      "preview_frame": "analysis/video-contact-sheets/preview-media/S11-V14.jpg"
+    },
+    {
+      "clip_id": "S12-V16",
+      "video_id": "V16",
+      "scene_number": 12,
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C259A261129_10145117_CANON.MP4",
+      "scene_title": "An embrace beside the altar",
+      "category": "family",
+      "trim": {
+        "start_source_frame": 30,
+        "end_source_frame_exclusive": 129,
+        "source_fps": 25,
+        "start_seconds": 1.2,
+        "end_seconds_exclusive": 5.16,
+        "start_timecode": "00:00:01:05",
+        "end_timecode_exclusive": "00:00:05:04",
+        "playback_rate": 1
+      },
+      "duration_frames_at_25": 99,
+      "editorial_evidence": "The woman in pink leans into the elder in blue and they come upright smiling.",
+      "technical_evidence": {
+        "median_proxy_sharpness": 1044.6,
+        "rapid_visual_change_samples": 10,
+        "sample_count": 20,
+        "median_250ms_rms_dbfs": -24.9,
+        "peak_bin_dbfs": -10.7
+      },
+      "audio_treatment": "Use low source ambience if it is free of distracting overlap.",
+      "preview_frame": "analysis/video-contact-sheets/preview-media/S12-V16.jpg"
+    },
+    {
+      "clip_id": "S14-V17",
+      "video_id": "V17",
+      "scene_number": 14,
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C262A261129_1016096G_CANON.MP4",
+      "scene_title": "They rise from the blessing",
+      "category": "blessing",
+      "trim": {
+        "start_source_frame": 3,
+        "end_source_frame_exclusive": 103,
+        "source_fps": 25,
+        "start_seconds": 0.12,
+        "end_seconds_exclusive": 4.12,
+        "start_timecode": "00:00:00:03",
+        "end_timecode_exclusive": "00:00:04:03",
+        "playback_rate": 1
+      },
+      "duration_frames_at_25": 100,
+      "editorial_evidence": "The couple rise from the elder's feet and turn toward her; later they trade smiles and gestures.",
+      "technical_evidence": {
+        "median_proxy_sharpness": 1263.8,
+        "rapid_visual_change_samples": 4,
+        "sample_count": 20,
+        "median_250ms_rms_dbfs": -29.4,
+        "peak_bin_dbfs": -13.9
+      },
+      "audio_treatment": "Use low source ambience if it is free of distracting overlap.",
+      "preview_frame": "analysis/video-contact-sheets/preview-media/S14-V17.jpg"
+    },
+    {
+      "clip_id": "S16-V21",
+      "video_id": "V21",
+      "scene_number": 16,
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C277A261129_10270330_CANON.MP4",
+      "scene_title": "Voices from the temple floor",
+      "category": "temple address",
+      "trim": {
+        "start_source_frame": 8,
+        "end_source_frame_exclusive": 133,
+        "source_fps": 25,
+        "start_seconds": 0.32,
+        "end_seconds_exclusive": 5.32,
+        "start_timecode": "00:00:00:08",
+        "end_timecode_exclusive": "00:00:05:08",
+        "playback_rate": 1
+      },
+      "duration_frames_at_25": 125,
+      "editorial_evidence": "Woman with a handheld microphone and seated group; fingers, faces and listening reactions are readable.",
+      "technical_evidence": {
+        "median_proxy_sharpness": 2527.8,
+        "rapid_visual_change_samples": 4,
+        "sample_count": 25,
+        "median_250ms_rms_dbfs": -13.1,
+        "peak_bin_dbfs": -0.9
+      },
+      "audio_treatment": "Try the original temple sound in sync. Keep clean, intelligible texture and retain a music-only fallback.",
+      "preview_frame": "analysis/video-contact-sheets/preview-media/S16-V21.jpg"
+    },
+    {
+      "clip_id": "S17-V22",
+      "video_id": "V22",
+      "scene_number": 17,
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C284H261129_1032458Q_CANON.MP4",
+      "scene_title": "The whole temple gathers",
+      "category": "temple",
+      "trim": {
+        "start_source_frame": 240,
+        "end_source_frame_exclusive": 840,
+        "source_fps": 100,
+        "start_seconds": 2.4,
+        "end_seconds_exclusive": 8.4,
+        "start_timecode": "00:00:02:40",
+        "end_timecode_exclusive": "00:00:08:40",
+        "playback_rate": 1
+      },
+      "duration_frames_at_25": 150,
+      "editorial_evidence": "Camera comes through the carved entrance to the room and follows the man beside the ritual platform.",
+      "technical_evidence": {
+        "median_proxy_sharpness": 1772.8,
+        "rapid_visual_change_samples": 13,
+        "sample_count": 30,
+        "median_250ms_rms_dbfs": -13.1,
+        "peak_bin_dbfs": 0.3
+      },
+      "audio_treatment": "Use low source ambience if it is free of distracting overlap.",
+      "preview_frame": "analysis/video-contact-sheets/preview-media/S17-V22.jpg"
+    },
+    {
+      "clip_id": "S18-V24",
+      "video_id": "V24",
+      "scene_number": 18,
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C289A261129_104139X1_CANON.MP4",
+      "scene_title": "Into the temple dance",
+      "category": "temple dance",
+      "trim": {
+        "start_source_frame": 31,
+        "end_source_frame_exclusive": 171,
+        "source_fps": 25,
+        "start_seconds": 1.24,
+        "end_seconds_exclusive": 6.84,
+        "start_timecode": "00:00:01:06",
+        "end_timecode_exclusive": "00:00:06:21",
+        "playback_rate": 1
+      },
+      "duration_frames_at_25": 140,
+      "editorial_evidence": "Architectural approach reveals the dancing line from behind carved foreground stone.",
+      "technical_evidence": {
+        "median_proxy_sharpness": 1162.2,
+        "rapid_visual_change_samples": 13,
+        "sample_count": 28,
+        "median_250ms_rms_dbfs": -12.6,
+        "peak_bin_dbfs": -0.6
+      },
+      "audio_treatment": "Use crowd rhythm briefly if clear. If camera audio contains competing PA music, mute the source and carry a single instrumental cue.",
+      "preview_frame": "analysis/video-contact-sheets/preview-media/S18-V24.jpg"
+    },
+    {
+      "clip_id": "S19-V23",
+      "video_id": "V23",
+      "scene_number": 19,
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C288A261129_104055QE_CANON.MP4",
+      "scene_title": "The temple dance line",
+      "category": "temple dance",
+      "trim": {
+        "start_source_frame": 130,
+        "end_source_frame_exclusive": 295,
+        "source_fps": 25,
+        "start_seconds": 5.2,
+        "end_seconds_exclusive": 11.8,
+        "start_timecode": "00:00:05:05",
+        "end_timecode_exclusive": "00:00:11:20",
+        "playback_rate": 1
+      },
+      "duration_frames_at_25": 165,
+      "editorial_evidence": "The pink, green and red outfits converge in a raised-hand dance line with smiling faces.",
+      "technical_evidence": {
+        "median_proxy_sharpness": 1918.1,
+        "rapid_visual_change_samples": 33,
+        "sample_count": 33,
+        "median_250ms_rms_dbfs": -12.8,
+        "peak_bin_dbfs": 1.9
+      },
+      "audio_treatment": "Use crowd rhythm briefly if clear. If camera audio contains competing PA music, mute the source and carry a single instrumental cue.",
+      "preview_frame": "analysis/video-contact-sheets/preview-media/S19-V23.jpg"
+    },
+    {
+      "clip_id": "S20-V25",
+      "video_id": "V25",
+      "scene_number": 20,
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C295A261129_105055JU_CANON.MP4",
+      "scene_title": "Family at the temple",
+      "category": "family",
+      "trim": {
+        "start_source_frame": 12,
+        "end_source_frame_exclusive": 122,
+        "source_fps": 25,
+        "start_seconds": 0.48,
+        "end_seconds_exclusive": 4.88,
+        "start_timecode": "00:00:00:12",
+        "end_timecode_exclusive": "00:00:04:22",
+        "playback_rate": 1
+      },
+      "duration_frames_at_25": 110,
+      "editorial_evidence": "Elders and the couple pose in two settled rows, with distinct family faces.",
+      "technical_evidence": {
+        "median_proxy_sharpness": 1778.3,
+        "rapid_visual_change_samples": 0,
+        "sample_count": 22,
+        "median_250ms_rms_dbfs": -29.6,
+        "peak_bin_dbfs": 1.5
+      },
+      "audio_treatment": "Use low source ambience if it is free of distracting overlap.",
+      "preview_frame": "analysis/video-contact-sheets/preview-media/S20-V25.jpg"
+    },
+    {
+      "clip_id": "S22-V26",
+      "video_id": "V26",
+      "scene_number": 22,
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C300A261129_10553101_CANON.MP4",
+      "scene_title": "Turning back from prayer",
+      "category": "couple",
+      "trim": {
+        "start_source_frame": 25,
+        "end_source_frame_exclusive": 145,
+        "source_fps": 25,
+        "start_seconds": 1.0,
+        "end_seconds_exclusive": 5.8,
+        "start_timecode": "00:00:01:00",
+        "end_timecode_exclusive": "00:00:05:20",
+        "playback_rate": 1
+      },
+      "duration_frames_at_25": 120,
+      "editorial_evidence": "Four worshippers turn from the shrine, then the couple face the lens with folded hands.",
+      "technical_evidence": {
+        "median_proxy_sharpness": 1268.4,
+        "rapid_visual_change_samples": 0,
+        "sample_count": 24,
+        "median_250ms_rms_dbfs": -23.6,
+        "peak_bin_dbfs": 1.3
+      },
+      "audio_treatment": "Use low source ambience if it is free of distracting overlap.",
+      "preview_frame": "analysis/video-contact-sheets/preview-media/S22-V26.jpg"
+    },
+    {
+      "clip_id": "S24-V28",
+      "video_id": "V28",
+      "scene_number": 24,
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C307A261129_110244RH_CANON.MP4",
+      "scene_title": "Folded hands in the aisle",
+      "category": "family",
+      "trim": {
+        "start_source_frame": 50,
+        "end_source_frame_exclusive": 140,
+        "source_fps": 25,
+        "start_seconds": 2.0,
+        "end_seconds_exclusive": 5.6,
+        "start_timecode": "00:00:02:00",
+        "end_timecode_exclusive": "00:00:05:15",
+        "playback_rate": 1
+      },
+      "duration_frames_at_25": 90,
+      "editorial_evidence": "An elder in a wheelchair folds his hands while being guided past the shrine.",
+      "technical_evidence": {
+        "median_proxy_sharpness": 997.8,
+        "rapid_visual_change_samples": 14,
+        "sample_count": 18,
+        "median_250ms_rms_dbfs": -30.2,
+        "peak_bin_dbfs": -9.5
+      },
+      "audio_treatment": "Use low source ambience if it is free of distracting overlap.",
+      "preview_frame": "analysis/video-contact-sheets/preview-media/S24-V28.jpg"
+    },
+    {
+      "clip_id": "S25-V29",
+      "video_id": "V29",
+      "scene_number": 25,
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C309H261129_110700TD_CANON.MP4",
+      "scene_title": "One last view of the temple",
+      "category": "temple exterior",
+      "trim": {
+        "start_source_frame": 56,
+        "end_source_frame_exclusive": 576,
+        "source_fps": 100,
+        "start_seconds": 0.56,
+        "end_seconds_exclusive": 5.76,
+        "start_timecode": "00:00:00:56",
+        "end_timecode_exclusive": "00:00:05:76",
+        "playback_rate": 1
+      },
+      "duration_frames_at_25": 130,
+      "editorial_evidence": "Temple spire, flag and stone tiers form a distinct exterior connector.",
+      "technical_evidence": {
+        "median_proxy_sharpness": 1737.0,
+        "rapid_visual_change_samples": 4,
+        "sample_count": 26,
+        "median_250ms_rms_dbfs": -38.9,
+        "peak_bin_dbfs": -12.4
+      },
+      "audio_treatment": "Mute the source track.",
+      "preview_frame": "analysis/video-contact-sheets/preview-media/S25-V29.jpg"
+    },
+    {
+      "clip_id": "S26-V31",
+      "video_id": "V31",
+      "scene_number": 26,
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C317H261129_11225913_CANON.MP4",
+      "scene_title": "The silver-jubilee banner",
+      "category": "hall wishes",
+      "trim": {
+        "start_source_frame": 860,
+        "end_source_frame_exclusive": 1340,
+        "source_fps": 100,
+        "start_seconds": 8.6,
+        "end_seconds_exclusive": 13.4,
+        "start_timecode": "00:00:08:60",
+        "end_timecode_exclusive": "00:00:13:40",
+        "playback_rate": 1
+      },
+      "duration_frames_at_25": 120,
+      "editorial_evidence": "Anniversary banner is legible, followed by an expressive raised-hand microphone address and separate front-row reactions.",
+      "technical_evidence": {
+        "median_proxy_sharpness": 1408.6,
+        "rapid_visual_change_samples": 0,
+        "sample_count": 24,
+        "median_250ms_rms_dbfs": -12.6,
+        "peak_bin_dbfs": -0.1
+      },
+      "audio_treatment": "Use low source ambience if it is free of distracting overlap.",
+      "preview_frame": "analysis/video-contact-sheets/preview-media/S26-V31.jpg"
+    },
+    {
+      "clip_id": "S27-V31",
+      "video_id": "V31",
+      "scene_number": 27,
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C317H261129_11225913_CANON.MP4",
+      "scene_title": "A wish for the couple",
+      "category": "hall wishes",
+      "trim": {
+        "start_source_frame": 2120,
+        "end_source_frame_exclusive": 2960,
+        "source_fps": 100,
+        "start_seconds": 21.2,
+        "end_seconds_exclusive": 29.6,
+        "start_timecode": "00:00:21:20",
+        "end_timecode_exclusive": "00:00:29:60",
+        "playback_rate": 1
+      },
+      "duration_frames_at_25": 210,
+      "editorial_evidence": "Anniversary banner is legible, followed by an expressive raised-hand microphone address and separate front-row reactions.",
+      "technical_evidence": {
+        "median_proxy_sharpness": 1221.3,
+        "rapid_visual_change_samples": 13,
+        "sample_count": 42,
+        "median_250ms_rms_dbfs": -13.4,
+        "peak_bin_dbfs": 3.1
+      },
+      "audio_treatment": "Audition in context. Keep one complete phrase after a local-language check. Duck music by 12–16 dB. Use the music bed if wording or PA spill is unclear.",
+      "preview_frame": "analysis/video-contact-sheets/preview-media/S27-V31.jpg"
+    },
+    {
+      "clip_id": "S28-V32",
+      "video_id": "V32",
+      "scene_number": 28,
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C324H261129_11371700_CANON.MP4",
+      "scene_title": "A full hall",
+      "category": "hall wishes",
+      "trim": {
+        "start_source_frame": 720,
+        "end_source_frame_exclusive": 1360,
+        "source_fps": 100,
+        "start_seconds": 7.2,
+        "end_seconds_exclusive": 13.6,
+        "start_timecode": "00:00:07:20",
+        "end_timecode_exclusive": "00:00:13:60",
+        "playback_rate": 1
+      },
+      "duration_frames_at_25": 160,
+      "editorial_evidence": "Move up audience aisle to the ceremony; separate shorter take on a second microphone speaker with backdrop.",
+      "technical_evidence": {
+        "median_proxy_sharpness": 1301.4,
+        "rapid_visual_change_samples": 27,
+        "sample_count": 32,
+        "median_250ms_rms_dbfs": -12.7,
+        "peak_bin_dbfs": -0.1
+      },
+      "audio_treatment": "Use low source ambience if it is free of distracting overlap.",
+      "preview_frame": "analysis/video-contact-sheets/preview-media/S28-V32.jpg"
+    },
+    {
+      "clip_id": "S29-V33",
+      "video_id": "V33",
+      "scene_number": 29,
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C326H261129_113914SP_CANON.MP4",
+      "scene_title": "A laugh in the front row",
+      "category": "hall reactions",
+      "trim": {
+        "start_source_frame": 436,
+        "end_source_frame_exclusive": 956,
+        "source_fps": 100,
+        "start_seconds": 4.36,
+        "end_seconds_exclusive": 9.56,
+        "start_timecode": "00:00:04:36",
+        "end_timecode_exclusive": "00:00:09:56",
+        "playback_rate": 1
+      },
+      "duration_frames_at_25": 130,
+      "editorial_evidence": "The woman in ivory laughs to her right; later the couple's seated reactions are clear.",
+      "technical_evidence": {
+        "median_proxy_sharpness": 1125.8,
+        "rapid_visual_change_samples": 13,
+        "sample_count": 26,
+        "median_250ms_rms_dbfs": -13.6,
+        "peak_bin_dbfs": 2.4
+      },
+      "audio_treatment": "Try this visible reaction with its camera sound. Favor recognizable laughter or natural room texture if it survives the mix.",
+      "preview_frame": "analysis/video-contact-sheets/preview-media/S29-V33.jpg"
+    },
+    {
+      "clip_id": "S31-V34",
+      "video_id": "V34",
+      "scene_number": 31,
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C327H261129_114020LJ_CANON.MP4",
+      "scene_title": "A voice from the front of the room",
+      "category": "hall wishes",
+      "trim": {
+        "start_source_frame": 160,
+        "end_source_frame_exclusive": 964,
+        "source_fps": 100,
+        "start_seconds": 1.6,
+        "end_seconds_exclusive": 9.64,
+        "start_timecode": "00:00:01:60",
+        "end_timecode_exclusive": "00:00:09:64",
+        "playback_rate": 1
+      },
+      "duration_frames_at_25": 201,
+      "editorial_evidence": "Woman in turquoise addresses the hall; the opposite angle yields a cutaway of elders and attentive guests.",
+      "technical_evidence": {
+        "median_proxy_sharpness": 1953.4,
+        "rapid_visual_change_samples": 13,
+        "sample_count": 41,
+        "median_250ms_rms_dbfs": -12.8,
+        "peak_bin_dbfs": 1.2
+      },
+      "audio_treatment": "Audition in context. Keep one complete phrase after a local-language check. Duck music by 12–16 dB. Use the music bed if wording or PA spill is unclear.",
+      "preview_frame": "analysis/video-contact-sheets/preview-media/S31-V34.jpg"
+    },
+    {
+      "clip_id": "S32-V37",
+      "video_id": "V37",
+      "scene_number": 32,
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C333H261129_1155345E_CANON.MP4",
+      "scene_title": "The dance circle opens",
+      "category": "hall dancing",
+      "trim": {
+        "start_source_frame": 420,
+        "end_source_frame_exclusive": 1220,
+        "source_fps": 100,
+        "start_seconds": 4.2,
+        "end_seconds_exclusive": 12.2,
+        "start_timecode": "00:00:04:20",
+        "end_timecode_exclusive": "00:00:12:20",
+        "playback_rate": 1
+      },
+      "duration_frames_at_25": 200,
+      "editorial_evidence": "The couple and younger guests join a rising line of hands; broad smiles remain readable before the foreground crowds in.",
+      "technical_evidence": {
+        "median_proxy_sharpness": 1165.6,
+        "rapid_visual_change_samples": 35,
+        "sample_count": 40,
+        "median_250ms_rms_dbfs": -13.2,
+        "peak_bin_dbfs": 1.3
+      },
+      "audio_treatment": "Use crowd rhythm briefly if clear. If camera audio contains competing PA music, mute the source and carry a single instrumental cue.",
+      "preview_frame": "analysis/video-contact-sheets/preview-media/S32-V37.jpg"
+    },
+    {
+      "clip_id": "S34-V38",
+      "video_id": "V38",
+      "scene_number": 34,
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C337H261129_115930SP_CANON.MP4",
+      "scene_title": "The couple join the circle",
+      "category": "hall dancing",
+      "trim": {
+        "start_source_frame": 2420,
+        "end_source_frame_exclusive": 3180,
+        "source_fps": 100,
+        "start_seconds": 24.2,
+        "end_seconds_exclusive": 31.8,
+        "start_timecode": "00:00:24:20",
+        "end_timecode_exclusive": "00:00:31:80",
+        "playback_rate": 1
+      },
+      "duration_frames_at_25": 190,
+      "editorial_evidence": "Early linked hands, the couple joining the circle, and an elder in brown dancing toward the younger women are separate usable beats.",
+      "technical_evidence": {
+        "median_proxy_sharpness": 1104.3,
+        "rapid_visual_change_samples": 38,
+        "sample_count": 38,
+        "median_250ms_rms_dbfs": -14.2,
+        "peak_bin_dbfs": 1.3
+      },
+      "audio_treatment": "Use crowd rhythm briefly if clear. If camera audio contains competing PA music, mute the source and carry a single instrumental cue.",
+      "preview_frame": "analysis/video-contact-sheets/preview-media/S34-V38.jpg"
+    },
+    {
+      "clip_id": "S36-V38",
+      "video_id": "V38",
+      "scene_number": 36,
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C337H261129_115930SP_CANON.MP4",
+      "scene_title": "The elders lead the dance",
+      "category": "hall dancing",
+      "trim": {
+        "start_source_frame": 4460,
+        "end_source_frame_exclusive": 5120,
+        "source_fps": 100,
+        "start_seconds": 44.6,
+        "end_seconds_exclusive": 51.2,
+        "start_timecode": "00:00:44:60",
+        "end_timecode_exclusive": "00:00:51:20",
+        "playback_rate": 1
+      },
+      "duration_frames_at_25": 165,
+      "editorial_evidence": "Early linked hands, the couple joining the circle, and an elder in brown dancing toward the younger women are separate usable beats.",
+      "technical_evidence": {
+        "median_proxy_sharpness": 1661.1,
+        "rapid_visual_change_samples": 33,
+        "sample_count": 33,
+        "median_250ms_rms_dbfs": -12.9,
+        "peak_bin_dbfs": 2.6
+      },
+      "audio_treatment": "Use crowd rhythm briefly if clear. If camera audio contains competing PA music, mute the source and carry a single instrumental cue.",
+      "preview_frame": "analysis/video-contact-sheets/preview-media/S36-V38.jpg"
+    },
+    {
+      "clip_id": "S46-V39",
+      "video_id": "V39",
+      "scene_number": 46,
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C349A261129_12413213_CANON.MP4",
+      "scene_title": "The portrait breaks into laughter",
+      "category": "hall candid",
+      "trim": {
+        "start_source_frame": 85,
+        "end_source_frame_exclusive": 215,
+        "source_fps": 25,
+        "start_seconds": 3.4,
+        "end_seconds_exclusive": 8.6,
+        "start_timecode": "00:00:03:10",
+        "end_timecode_exclusive": "00:00:08:15",
+        "playback_rate": 1
+      },
+      "duration_frames_at_25": 130,
+      "editorial_evidence": "Formal four-person group breaks into laughter and animated greeting; faces remain legible against the banner.",
+      "technical_evidence": {
+        "median_proxy_sharpness": 1347.2,
+        "rapid_visual_change_samples": 21,
+        "sample_count": 26,
+        "median_250ms_rms_dbfs": -13.4,
+        "peak_bin_dbfs": 2.9
+      },
+      "audio_treatment": "Try this visible reaction with its camera sound. Favor recognizable laughter or natural room texture if it survives the mix.",
+      "preview_frame": "analysis/video-contact-sheets/preview-media/S46-V39.jpg"
+    },
+    {
+      "clip_id": "S48-V43",
+      "video_id": "V43",
+      "scene_number": 48,
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C364A261129_130054D4_CANON.MP4",
+      "scene_title": "Passing plates down the table",
+      "category": "lunch",
+      "trim": {
+        "start_source_frame": 90,
+        "end_source_frame_exclusive": 210,
+        "source_fps": 25,
+        "start_seconds": 3.6,
+        "end_seconds_exclusive": 8.4,
+        "start_timecode": "00:00:03:15",
+        "end_timecode_exclusive": "00:00:08:10",
+        "playback_rate": 1
+      },
+      "duration_frames_at_25": 120,
+      "editorial_evidence": "Younger helpers serve from the buffet while an elder approaches the table; later gives more serving hands.",
+      "technical_evidence": {
+        "median_proxy_sharpness": 2088.9,
+        "rapid_visual_change_samples": 6,
+        "sample_count": 24,
+        "median_250ms_rms_dbfs": -14.9,
+        "peak_bin_dbfs": 0.3
+      },
+      "audio_treatment": "Use low source ambience if it is free of distracting overlap.",
+      "preview_frame": "analysis/video-contact-sheets/preview-media/S48-V43.jpg"
+    },
+    {
+      "clip_id": "S49-V45",
+      "video_id": "V45",
+      "scene_number": 49,
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C367A261129_1313063V_CANON.MP4",
+      "scene_title": "The couple serve the elders",
+      "category": "lunch",
+      "trim": {
+        "start_source_frame": 89,
+        "end_source_frame_exclusive": 244,
+        "source_fps": 25,
+        "start_seconds": 3.56,
+        "end_seconds_exclusive": 9.76,
+        "start_timecode": "00:00:03:14",
+        "end_timecode_exclusive": "00:00:09:19",
+        "playback_rate": 1
+      },
+      "duration_frames_at_25": 155,
+      "editorial_evidence": "The couple bend in to serve seated elders, with hands and plates in the same frame.",
+      "technical_evidence": {
+        "median_proxy_sharpness": 1774.0,
+        "rapid_visual_change_samples": 12,
+        "sample_count": 31,
+        "median_250ms_rms_dbfs": -14.4,
+        "peak_bin_dbfs": 0.2
+      },
+      "audio_treatment": "Use low source ambience if it is free of distracting overlap.",
+      "preview_frame": "analysis/video-contact-sheets/preview-media/S49-V45.jpg"
+    },
+    {
+      "clip_id": "S50-V46",
+      "video_id": "V46",
+      "scene_number": 50,
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C368A261129_131439S5_CANON.MP4",
+      "scene_title": "A blessing over lunch",
+      "category": "lunch blessing",
+      "trim": {
+        "start_source_frame": 137,
+        "end_source_frame_exclusive": 252,
+        "source_fps": 25,
+        "start_seconds": 5.48,
+        "end_seconds_exclusive": 10.08,
+        "start_timecode": "00:00:05:12",
+        "end_timecode_exclusive": "00:00:10:02",
+        "playback_rate": 1
+      },
+      "duration_frames_at_25": 115,
+      "editorial_evidence": "Woman in pink bends toward an elder, who raises a hand to her head while she holds a plate.",
+      "technical_evidence": {
+        "median_proxy_sharpness": 1976.3,
+        "rapid_visual_change_samples": 11,
+        "sample_count": 23,
+        "median_250ms_rms_dbfs": -14.9,
+        "peak_bin_dbfs": 1.4
+      },
+      "audio_treatment": "Favor quiet room texture only if nearby voices and dishes sit cleanly under the blessing. Keep music low through the hand gesture.",
+      "preview_frame": "analysis/video-contact-sheets/preview-media/S50-V46.jpg"
+    },
+    {
+      "clip_id": "S52-V47",
+      "video_id": "V47",
+      "scene_number": 52,
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C376A261129_134829J4_CANON.MP4",
+      "scene_title": "An elder reaches out",
+      "category": "bus farewell",
+      "trim": {
+        "start_source_frame": 4,
+        "end_source_frame_exclusive": 54,
+        "source_fps": 25,
+        "start_seconds": 0.16,
+        "end_seconds_exclusive": 2.16,
+        "start_timecode": "00:00:00:04",
+        "end_timecode_exclusive": "00:00:02:04",
+        "playback_rate": 1
+      },
+      "duration_frames_at_25": 50,
+      "editorial_evidence": "Seated elder reaches out to touch the woman's shoulder and lowers her hand.",
+      "technical_evidence": {
+        "median_proxy_sharpness": 3014.8,
+        "rapid_visual_change_samples": 6,
+        "sample_count": 10,
+        "median_250ms_rms_dbfs": -21.5,
+        "peak_bin_dbfs": -8.2
+      },
+      "audio_treatment": "Use low source ambience if it is free of distracting overlap.",
+      "preview_frame": "analysis/video-contact-sheets/preview-media/S52-V47.jpg"
+    },
+    {
+      "clip_id": "S54-V48",
+      "video_id": "V48",
+      "scene_number": 54,
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C377A261129_1348595E_CANON.MP4",
+      "scene_title": "The bus erupts in smiles",
+      "category": "bus farewell",
+      "trim": {
+        "start_source_frame": 210,
+        "end_source_frame_exclusive": 400,
+        "source_fps": 25,
+        "start_seconds": 8.4,
+        "end_seconds_exclusive": 16.0,
+        "start_timecode": "00:00:08:10",
+        "end_timecode_exclusive": "00:00:16:00",
+        "playback_rate": 1
+      },
+      "duration_frames_at_25": 190,
+      "editorial_evidence": "Strong exposure settles, then the woman smiles while elders laugh and lift their hands down the bus aisle.",
+      "technical_evidence": {
+        "median_proxy_sharpness": 3291.1,
+        "rapid_visual_change_samples": 23,
+        "sample_count": 38,
+        "median_250ms_rms_dbfs": -14.6,
+        "peak_bin_dbfs": 3.4
+      },
+      "audio_treatment": "Try this visible reaction with its camera sound. Favor recognizable laughter or natural room texture if it survives the mix.",
+      "preview_frame": "analysis/video-contact-sheets/preview-media/S54-V48.jpg"
+    }
+  ],
+  "unique_source_videos": 32,
+  "reviewed_alternates": [
+    {
+      "video_id": "V01",
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C213A261129_093449EJ_CANON.MP4",
+      "candidate_ranges": [
+        {
+          "start_source_frame": 5,
+          "end_source_frame_exclusive": 59,
+          "source_fps": 25,
+          "start_seconds": 0.2,
+          "end_seconds_exclusive": 2.36,
+          "start_timecode": "00:00:00:05",
+          "end_timecode_exclusive": "00:00:02:09",
+          "playback_rate": 1,
+          "technical_evidence": {
+            "median_proxy_sharpness": 3954.3,
+            "rapid_visual_change_samples": 11,
+            "sample_count": 11,
+            "median_250ms_rms_dbfs": -23.2,
+            "peak_bin_dbfs": -8.4
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "V02",
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C214A261129_093507FE_CANON.MP4",
+      "candidate_ranges": [
+        {
+          "start_source_frame": 12,
+          "end_source_frame_exclusive": 73,
+          "source_fps": 25,
+          "start_seconds": 0.48,
+          "end_seconds_exclusive": 2.92,
+          "start_timecode": "00:00:00:12",
+          "end_timecode_exclusive": "00:00:02:23",
+          "playback_rate": 1,
+          "technical_evidence": {
+            "median_proxy_sharpness": 1624.9,
+            "rapid_visual_change_samples": 6,
+            "sample_count": 12,
+            "median_250ms_rms_dbfs": -31.8,
+            "peak_bin_dbfs": -13.5
+          }
+        },
+        {
+          "start_source_frame": 215,
+          "end_source_frame_exclusive": 275,
+          "source_fps": 25,
+          "start_seconds": 8.6,
+          "end_seconds_exclusive": 11.0,
+          "start_timecode": "00:00:08:15",
+          "end_timecode_exclusive": "00:00:11:00",
+          "playback_rate": 1,
+          "technical_evidence": {
+            "median_proxy_sharpness": 3284.2,
+            "rapid_visual_change_samples": 0,
+            "sample_count": 12,
+            "median_250ms_rms_dbfs": -35.4,
+            "peak_bin_dbfs": -18.8
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "V06",
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C232A261129_095108XG_CANON.MP4",
+      "candidate_ranges": [
+        {
+          "start_source_frame": 205,
+          "end_source_frame_exclusive": 315,
+          "source_fps": 25,
+          "start_seconds": 8.2,
+          "end_seconds_exclusive": 12.6,
+          "start_timecode": "00:00:08:05",
+          "end_timecode_exclusive": "00:00:12:15",
+          "playback_rate": 1,
+          "technical_evidence": {
+            "median_proxy_sharpness": 709.0,
+            "rapid_visual_change_samples": 9,
+            "sample_count": 22,
+            "median_250ms_rms_dbfs": -16.1,
+            "peak_bin_dbfs": -4.0
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "V07",
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C235A261129_095708D4_CANON.MP4",
+      "candidate_ranges": [
+        {
+          "start_source_frame": 285,
+          "end_source_frame_exclusive": 445,
+          "source_fps": 25,
+          "start_seconds": 11.4,
+          "end_seconds_exclusive": 17.8,
+          "start_timecode": "00:00:11:10",
+          "end_timecode_exclusive": "00:00:17:20",
+          "playback_rate": 1,
+          "technical_evidence": {
+            "median_proxy_sharpness": 2391.8,
+            "rapid_visual_change_samples": 16,
+            "sample_count": 32,
+            "median_250ms_rms_dbfs": -21.1,
+            "peak_bin_dbfs": 1.6
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "V10",
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C243A261129_10032642_CANON.MP4",
+      "candidate_ranges": [
+        {
+          "start_source_frame": 1440,
+          "end_source_frame_exclusive": 1550,
+          "source_fps": 25,
+          "start_seconds": 57.6,
+          "end_seconds_exclusive": 62.0,
+          "start_timecode": "00:00:57:15",
+          "end_timecode_exclusive": "00:01:02:00",
+          "playback_rate": 1,
+          "technical_evidence": {
+            "median_proxy_sharpness": 1529.6,
+            "rapid_visual_change_samples": 20,
+            "sample_count": 22,
+            "median_250ms_rms_dbfs": -14.6,
+            "peak_bin_dbfs": -0.3
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "V11",
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C246A261129_100637DS_CANON.MP4",
+      "candidate_ranges": [
+        {
+          "start_source_frame": 405,
+          "end_source_frame_exclusive": 485,
+          "source_fps": 25,
+          "start_seconds": 16.2,
+          "end_seconds_exclusive": 19.4,
+          "start_timecode": "00:00:16:05",
+          "end_timecode_exclusive": "00:00:19:10",
+          "playback_rate": 1,
+          "technical_evidence": {
+            "median_proxy_sharpness": 1284.8,
+            "rapid_visual_change_samples": 2,
+            "sample_count": 16,
+            "median_250ms_rms_dbfs": -19.1,
+            "peak_bin_dbfs": 0.7
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "V12",
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C247A261129_100736AU_CANON.MP4",
+      "candidate_ranges": [
+        {
+          "start_source_frame": 13,
+          "end_source_frame_exclusive": 97,
+          "source_fps": 25,
+          "start_seconds": 0.52,
+          "end_seconds_exclusive": 3.88,
+          "start_timecode": "00:00:00:13",
+          "end_timecode_exclusive": "00:00:03:22",
+          "playback_rate": 1,
+          "technical_evidence": {
+            "median_proxy_sharpness": 810.1,
+            "rapid_visual_change_samples": 0,
+            "sample_count": 17,
+            "median_250ms_rms_dbfs": -27.6,
+            "peak_bin_dbfs": -12.2
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "V15",
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C258A261129_10142608_CANON.MP4",
+      "candidate_ranges": [
+        {
+          "start_source_frame": 15,
+          "end_source_frame_exclusive": 70,
+          "source_fps": 25,
+          "start_seconds": 0.6,
+          "end_seconds_exclusive": 2.8,
+          "start_timecode": "00:00:00:15",
+          "end_timecode_exclusive": "00:00:02:20",
+          "playback_rate": 1,
+          "technical_evidence": {
+            "median_proxy_sharpness": 933.9,
+            "rapid_visual_change_samples": 11,
+            "sample_count": 11,
+            "median_250ms_rms_dbfs": -25.0,
+            "peak_bin_dbfs": -9.0
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "V17",
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C262A261129_1016096G_CANON.MP4",
+      "candidate_ranges": [
+        {
+          "start_source_frame": 150,
+          "end_source_frame_exclusive": 240,
+          "source_fps": 25,
+          "start_seconds": 6.0,
+          "end_seconds_exclusive": 9.6,
+          "start_timecode": "00:00:06:00",
+          "end_timecode_exclusive": "00:00:09:15",
+          "playback_rate": 1,
+          "technical_evidence": {
+            "median_proxy_sharpness": 1408.9,
+            "rapid_visual_change_samples": 7,
+            "sample_count": 18,
+            "median_250ms_rms_dbfs": -20.0,
+            "peak_bin_dbfs": -3.1
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "V18",
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C268A261129_102059TL_CANON.MP4",
+      "candidate_ranges": [
+        {
+          "start_source_frame": 315,
+          "end_source_frame_exclusive": 435,
+          "source_fps": 25,
+          "start_seconds": 12.6,
+          "end_seconds_exclusive": 17.4,
+          "start_timecode": "00:00:12:15",
+          "end_timecode_exclusive": "00:00:17:10",
+          "playback_rate": 1,
+          "technical_evidence": {
+            "median_proxy_sharpness": 852.7,
+            "rapid_visual_change_samples": 1,
+            "sample_count": 24,
+            "median_250ms_rms_dbfs": -12.6,
+            "peak_bin_dbfs": 0.0
+          }
+        },
+        {
+          "start_source_frame": 700,
+          "end_source_frame_exclusive": 820,
+          "source_fps": 25,
+          "start_seconds": 28.0,
+          "end_seconds_exclusive": 32.8,
+          "start_timecode": "00:00:28:00",
+          "end_timecode_exclusive": "00:00:32:20",
+          "playback_rate": 1,
+          "technical_evidence": {
+            "median_proxy_sharpness": 1278.5,
+            "rapid_visual_change_samples": 4,
+            "sample_count": 24,
+            "median_250ms_rms_dbfs": -12.4,
+            "peak_bin_dbfs": 0.3
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "V19",
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C274A261129_1025094N_CANON.MP4",
+      "candidate_ranges": [
+        {
+          "start_source_frame": 12,
+          "end_source_frame_exclusive": 70,
+          "source_fps": 25,
+          "start_seconds": 0.48,
+          "end_seconds_exclusive": 2.8,
+          "start_timecode": "00:00:00:12",
+          "end_timecode_exclusive": "00:00:02:20",
+          "playback_rate": 1,
+          "technical_evidence": {
+            "median_proxy_sharpness": 1751.2,
+            "rapid_visual_change_samples": 0,
+            "sample_count": 11,
+            "median_250ms_rms_dbfs": -12.6,
+            "peak_bin_dbfs": 1.1
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "V20",
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C275A261129_102538DA_CANON.MP4",
+      "candidate_ranges": [
+        {
+          "start_source_frame": 12,
+          "end_source_frame_exclusive": 122,
+          "source_fps": 25,
+          "start_seconds": 0.48,
+          "end_seconds_exclusive": 4.88,
+          "start_timecode": "00:00:00:12",
+          "end_timecode_exclusive": "00:00:04:22",
+          "playback_rate": 1,
+          "technical_evidence": {
+            "median_proxy_sharpness": 2245.3,
+            "rapid_visual_change_samples": 5,
+            "sample_count": 22,
+            "median_250ms_rms_dbfs": -13.4,
+            "peak_bin_dbfs": -0.5
+          }
+        },
+        {
+          "start_source_frame": 341,
+          "end_source_frame_exclusive": 401,
+          "source_fps": 25,
+          "start_seconds": 13.64,
+          "end_seconds_exclusive": 16.04,
+          "start_timecode": "00:00:13:16",
+          "end_timecode_exclusive": "00:00:16:01",
+          "playback_rate": 1,
+          "technical_evidence": {
+            "median_proxy_sharpness": 1822.2,
+            "rapid_visual_change_samples": 2,
+            "sample_count": 12,
+            "median_250ms_rms_dbfs": -11.9,
+            "peak_bin_dbfs": -0.4
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "V30",
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C316A261129_11224600_CANON.MP4",
+      "candidate_ranges": [
+        {
+          "start_source_frame": 8,
+          "end_source_frame_exclusive": 47,
+          "source_fps": 25,
+          "start_seconds": 0.32,
+          "end_seconds_exclusive": 1.88,
+          "start_timecode": "00:00:00:08",
+          "end_timecode_exclusive": "00:00:01:22",
+          "playback_rate": 1,
+          "technical_evidence": {
+            "median_proxy_sharpness": 1211.2,
+            "rapid_visual_change_samples": 0,
+            "sample_count": 8,
+            "median_250ms_rms_dbfs": -12.2,
+            "peak_bin_dbfs": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "V31",
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C317H261129_11225913_CANON.MP4",
+      "candidate_ranges": [
+        {
+          "start_source_frame": 4860,
+          "end_source_frame_exclusive": 5420,
+          "source_fps": 100,
+          "start_seconds": 48.6,
+          "end_seconds_exclusive": 54.2,
+          "start_timecode": "00:00:48:60",
+          "end_timecode_exclusive": "00:00:54:20",
+          "playback_rate": 1,
+          "technical_evidence": {
+            "median_proxy_sharpness": 2297.6,
+            "rapid_visual_change_samples": 26,
+            "sample_count": 28,
+            "median_250ms_rms_dbfs": -13.4,
+            "peak_bin_dbfs": 1.3
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "V32",
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C324H261129_11371700_CANON.MP4",
+      "candidate_ranges": [
+        {
+          "start_source_frame": 2828,
+          "end_source_frame_exclusive": 3228,
+          "source_fps": 100,
+          "start_seconds": 28.28,
+          "end_seconds_exclusive": 32.28,
+          "start_timecode": "00:00:28:28",
+          "end_timecode_exclusive": "00:00:32:28",
+          "playback_rate": 1,
+          "technical_evidence": {
+            "median_proxy_sharpness": 1172.9,
+            "rapid_visual_change_samples": 6,
+            "sample_count": 20,
+            "median_250ms_rms_dbfs": -12.6,
+            "peak_bin_dbfs": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "V33",
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C326H261129_113914SP_CANON.MP4",
+      "candidate_ranges": [
+        {
+          "start_source_frame": 1300,
+          "end_source_frame_exclusive": 1860,
+          "source_fps": 100,
+          "start_seconds": 13.0,
+          "end_seconds_exclusive": 18.6,
+          "start_timecode": "00:00:13:00",
+          "end_timecode_exclusive": "00:00:18:60",
+          "playback_rate": 1,
+          "technical_evidence": {
+            "median_proxy_sharpness": 1529.5,
+            "rapid_visual_change_samples": 2,
+            "sample_count": 28,
+            "median_250ms_rms_dbfs": -12.8,
+            "peak_bin_dbfs": 0.2
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "V34",
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C327H261129_114020LJ_CANON.MP4",
+      "candidate_ranges": [
+        {
+          "start_source_frame": 1980,
+          "end_source_frame_exclusive": 2500,
+          "source_fps": 100,
+          "start_seconds": 19.8,
+          "end_seconds_exclusive": 25.0,
+          "start_timecode": "00:00:19:80",
+          "end_timecode_exclusive": "00:00:25:00",
+          "playback_rate": 1,
+          "technical_evidence": {
+            "median_proxy_sharpness": 2482.8,
+            "rapid_visual_change_samples": 26,
+            "sample_count": 26,
+            "median_250ms_rms_dbfs": -13.1,
+            "peak_bin_dbfs": 1.3
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "V35",
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C329H261129_114356EJ_CANON.MP4",
+      "candidate_ranges": [
+        {
+          "start_source_frame": 2056,
+          "end_source_frame_exclusive": 2976,
+          "source_fps": 100,
+          "start_seconds": 20.56,
+          "end_seconds_exclusive": 29.76,
+          "start_timecode": "00:00:20:56",
+          "end_timecode_exclusive": "00:00:29:76",
+          "playback_rate": 1,
+          "technical_evidence": {
+            "median_proxy_sharpness": 1866.5,
+            "rapid_visual_change_samples": 2,
+            "sample_count": 46,
+            "median_250ms_rms_dbfs": -12.0,
+            "peak_bin_dbfs": 1.4
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "V36",
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C330A261129_114513FE_CANON.MP4",
+      "candidate_ranges": [
+        {
+          "start_source_frame": 11,
+          "end_source_frame_exclusive": 60,
+          "source_fps": 25,
+          "start_seconds": 0.44,
+          "end_seconds_exclusive": 2.4,
+          "start_timecode": "00:00:00:11",
+          "end_timecode_exclusive": "00:00:02:10",
+          "playback_rate": 1,
+          "technical_evidence": {
+            "median_proxy_sharpness": 1772.6,
+            "rapid_visual_change_samples": 2,
+            "sample_count": 9,
+            "median_250ms_rms_dbfs": -12.4,
+            "peak_bin_dbfs": -0.2
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "V38",
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C337H261129_115930SP_CANON.MP4",
+      "candidate_ranges": [
+        {
+          "start_source_frame": 160,
+          "end_source_frame_exclusive": 720,
+          "source_fps": 100,
+          "start_seconds": 1.6,
+          "end_seconds_exclusive": 7.2,
+          "start_timecode": "00:00:01:60",
+          "end_timecode_exclusive": "00:00:07:20",
+          "playback_rate": 1,
+          "technical_evidence": {
+            "median_proxy_sharpness": 1871.8,
+            "rapid_visual_change_samples": 28,
+            "sample_count": 28,
+            "median_250ms_rms_dbfs": -13.1,
+            "peak_bin_dbfs": 1.2
+          }
+        },
+        {
+          "start_source_frame": 6600,
+          "end_source_frame_exclusive": 6960,
+          "source_fps": 100,
+          "start_seconds": 66.0,
+          "end_seconds_exclusive": 69.6,
+          "start_timecode": "00:01:06:00",
+          "end_timecode_exclusive": "00:01:09:60",
+          "playback_rate": 1,
+          "technical_evidence": {
+            "median_proxy_sharpness": 895.5,
+            "rapid_visual_change_samples": 18,
+            "sample_count": 18,
+            "median_250ms_rms_dbfs": -13.7,
+            "peak_bin_dbfs": -0.2
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "V40",
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C352A261129_124726P5_CANON.MP4",
+      "candidate_ranges": [
+        {
+          "start_source_frame": 25,
+          "end_source_frame_exclusive": 155,
+          "source_fps": 25,
+          "start_seconds": 1.0,
+          "end_seconds_exclusive": 6.2,
+          "start_timecode": "00:00:01:00",
+          "end_timecode_exclusive": "00:00:06:05",
+          "playback_rate": 1,
+          "technical_evidence": {
+            "median_proxy_sharpness": 1217.1,
+            "rapid_visual_change_samples": 9,
+            "sample_count": 26,
+            "median_250ms_rms_dbfs": -14.0,
+            "peak_bin_dbfs": 2.5
+          }
+        },
+        {
+          "start_source_frame": 430,
+          "end_source_frame_exclusive": 670,
+          "source_fps": 25,
+          "start_seconds": 17.2,
+          "end_seconds_exclusive": 26.8,
+          "start_timecode": "00:00:17:05",
+          "end_timecode_exclusive": "00:00:26:20",
+          "playback_rate": 1,
+          "technical_evidence": {
+            "median_proxy_sharpness": 1723.4,
+            "rapid_visual_change_samples": 0,
+            "sample_count": 48,
+            "median_250ms_rms_dbfs": -13.5,
+            "peak_bin_dbfs": 2.1
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "V41",
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C356A261129_125411VG_CANON.MP4",
+      "candidate_ranges": [
+        {
+          "start_source_frame": 32,
+          "end_source_frame_exclusive": 147,
+          "source_fps": 25,
+          "start_seconds": 1.28,
+          "end_seconds_exclusive": 5.88,
+          "start_timecode": "00:00:01:07",
+          "end_timecode_exclusive": "00:00:05:22",
+          "playback_rate": 1,
+          "technical_evidence": {
+            "median_proxy_sharpness": 1987.9,
+            "rapid_visual_change_samples": 1,
+            "sample_count": 23,
+            "median_250ms_rms_dbfs": -18.4,
+            "peak_bin_dbfs": -4.5
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "V42",
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C360A261129_125628B0_CANON.MP4",
+      "candidate_ranges": [
+        {
+          "start_source_frame": 14,
+          "end_source_frame_exclusive": 80,
+          "source_fps": 25,
+          "start_seconds": 0.56,
+          "end_seconds_exclusive": 3.2,
+          "start_timecode": "00:00:00:14",
+          "end_timecode_exclusive": "00:00:03:05",
+          "playback_rate": 1,
+          "technical_evidence": {
+            "median_proxy_sharpness": 1243.7,
+            "rapid_visual_change_samples": 3,
+            "sample_count": 13,
+            "median_250ms_rms_dbfs": -14.9,
+            "peak_bin_dbfs": 0.9
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "V43",
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C364A261129_130054D4_CANON.MP4",
+      "candidate_ranges": [
+        {
+          "start_source_frame": 380,
+          "end_source_frame_exclusive": 495,
+          "source_fps": 25,
+          "start_seconds": 15.2,
+          "end_seconds_exclusive": 19.8,
+          "start_timecode": "00:00:15:05",
+          "end_timecode_exclusive": "00:00:19:20",
+          "playback_rate": 1,
+          "technical_evidence": {
+            "median_proxy_sharpness": 2058.8,
+            "rapid_visual_change_samples": 10,
+            "sample_count": 23,
+            "median_250ms_rms_dbfs": -16.2,
+            "peak_bin_dbfs": 0.2
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "V44",
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C365A261129_130153LM_CANON.MP4",
+      "candidate_ranges": [
+        {
+          "start_source_frame": 77,
+          "end_source_frame_exclusive": 207,
+          "source_fps": 25,
+          "start_seconds": 3.08,
+          "end_seconds_exclusive": 8.28,
+          "start_timecode": "00:00:03:02",
+          "end_timecode_exclusive": "00:00:08:07",
+          "playback_rate": 1,
+          "technical_evidence": {
+            "median_proxy_sharpness": 1841.4,
+            "rapid_visual_change_samples": 5,
+            "sample_count": 26,
+            "median_250ms_rms_dbfs": -16.9,
+            "peak_bin_dbfs": 0.1
+          }
+        },
+        {
+          "start_source_frame": 303,
+          "end_source_frame_exclusive": 413,
+          "source_fps": 25,
+          "start_seconds": 12.12,
+          "end_seconds_exclusive": 16.52,
+          "start_timecode": "00:00:12:03",
+          "end_timecode_exclusive": "00:00:16:13",
+          "playback_rate": 1,
+          "technical_evidence": {
+            "median_proxy_sharpness": 2725.4,
+            "rapid_visual_change_samples": 4,
+            "sample_count": 22,
+            "median_250ms_rms_dbfs": -15.1,
+            "peak_bin_dbfs": 1.9
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "V45",
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C367A261129_1313063V_CANON.MP4",
+      "candidate_ranges": [
+        {
+          "start_source_frame": 400,
+          "end_source_frame_exclusive": 520,
+          "source_fps": 25,
+          "start_seconds": 16.0,
+          "end_seconds_exclusive": 20.8,
+          "start_timecode": "00:00:16:00",
+          "end_timecode_exclusive": "00:00:20:20",
+          "playback_rate": 1,
+          "technical_evidence": {
+            "median_proxy_sharpness": 2332.9,
+            "rapid_visual_change_samples": 9,
+            "sample_count": 24,
+            "median_250ms_rms_dbfs": -15.2,
+            "peak_bin_dbfs": 2.0
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "V48",
+      "source": "photo/Vimal Sir 25th Marriage Annivarsary Photo video 29-11-26/video/A_0002C377A261129_1348595E_CANON.MP4",
+      "candidate_ranges": [
+        {
+          "start_source_frame": 435,
+          "end_source_frame_exclusive": 540,
+          "source_fps": 25,
+          "start_seconds": 17.4,
+          "end_seconds_exclusive": 21.6,
+          "start_timecode": "00:00:17:10",
+          "end_timecode_exclusive": "00:00:21:15",
+          "playback_rate": 1,
+          "technical_evidence": {
+            "median_proxy_sharpness": 3558.2,
+            "rapid_visual_change_samples": 10,
+            "sample_count": 21,
+            "median_250ms_rms_dbfs": -15.1,
+            "peak_bin_dbfs": 1.4
+          }
+        }
+      ]
+    }
+  ]
+}

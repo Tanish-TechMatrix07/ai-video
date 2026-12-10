@@ -10,6 +10,7 @@
   "private": true,
   "dependencies": {
     "@remotion/cli": "4.0.549",
+    "@remotion/media": "4.0.549",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "remotion": "4.0.549"
@@ -24,6 +25,7 @@
   },
   "scripts": {
     "dev": "remotion studio",
+    "preview": "remotion render AnniversaryFilm output/anniversary-preview.mp4 --scale=0.5 --concurrency=2 --codec=h264 --audio-codec=aac --x264-preset=veryfast --crf=19 --jpeg-quality=89",
     "build": "remotion bundle",
     "upgrade": "remotion upgrade",
     "lint": "eslint src && tsc"

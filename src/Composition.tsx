@@ -1,25 +1,70 @@
-import { CalculateMetadataFunction, Composition } from "remotion";
+import { Video } from "@remotion/media";
+import { AbsoluteFill, Sequence } from "remotion";
+import { Photograph } from "./film/Photograph";
+import { FilmTitle, SceneCaption } from "./film/Title";
+import {
+  PictureFade,
+  PreviousPhotograph,
+  dissolveFrames,
+} from "./film/Transitions";
+import { Sound, SoundSettings } from "./film/Sound";
+import { clipPath, film, filmAsset } from "./film/timeline";
 
-type Props = {};
-
-const calculateMetadata: CalculateMetadataFunction<Props> = () => {
-  return {};
-};
-
-export const MyComposition = () => {
-  return (
-    <Composition
-      id="MyComp"
-      component={MyComponent}
-      durationInFrames={60}
-      fps={30}
-      width={1280}
-      height={720}
-      calculateMetadata={calculateMetadata}
-    />
-  );
-};
-
-export const MyComponent: React.FC<Props> = () => {
-  return null;
-};
+export const AnniversaryFilm = (sound: SoundSettings) => (
+  <AbsoluteFill style={{ backgroundColor: "#000" }}>
+    {film.scenes.map((shot, index) => {
+      const next = film.scenes[index + 1];
+      const previous = film.scenes[index - 1];
+      const dissolve = dissolveFrames[shot.media_label];
+      return (
+        <Sequence
+          key={shot.scene_number}
+          from={shot.start_frame}
+          durationInFrames={shot.duration_frames}
+          name={`${String(shot.scene_number).padStart(2, "0")} · ${shot.title}`}
+          premountFor={15}
+        >
+          {shot.media_type === "video" ? (
+            <Video
+              src={filmAsset(clipPath(shot))}
+              muted
+              objectFit="cover"
+              style={{ width: "100%", height: "100%" }}
+            />
+          ) : (
+            <Photograph
+              label={shot.media_label}
+              duration={shot.duration_frames}
+            />
+          )}
+          {dissolve && previous?.media_type === "photo" ? (
+            <PreviousPhotograph shot={previous} frames={dissolve} />
+          ) : null}
+          {shot.media_label === "P068" ? <FilmTitle /> : null}
+          {shot.media_label === "V03" ? (
+            <SceneCaption
+              duration={shot.duration_frames}
+              leadIn="A warm welcome to our guests from"
+              title="Sadbhavna Vrudhashram"
+            />
+          ) : null}
+          {shot.media_label === "V04" ? (
+            <SceneCaption
+              duration={shot.duration_frames}
+              title="Welcoming Guests with Tilak"
+            />
+          ) : null}
+          {shot.media_label === "V21" ? (
+            <SceneCaption
+              duration={shot.duration_frames}
+              title="Bhakti Songs at the Temple"
+            />
+          ) : null}
+          {shot.media_label === "P069" ? <FilmTitle closing /> : null}
+          <PictureFade shot={shot} next={next} />
+        </Sequence>
+      );
+    })}
+    <Sound {...sound} />
+  </AbsoluteFill>
+);
